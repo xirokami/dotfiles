@@ -11,7 +11,7 @@ input {
     }
   }
   touchpad {
-    dwt
+    // dwt
     tap
     natural-scroll
     scroll-factor 0.25
@@ -20,5 +20,4 @@ input {
     accel-speed -1
   }
   //focus-follows-mouse
-  workspace-auto-back-and-forth
 }

@@ -30,23 +30,26 @@ window-rule {
   open-floating true
 }
 
-// window-rule {
-//
-//     popups {
-//         geometry-corner-radius 16
-//         opacity 0.5
-//
-//         background-effect {
-//             blur true
-//         }
-//     }
-// }
+window-rule {
+  match app-id="scrcpy"
+  default-column-width { fixed 455; }
+}
 
 window-rule {
   match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
   default-floating-position x=10 y=10 relative-to="bottom-right"
   open-focused false
 }
+
+
+window-rule {
+  match app-id="dev.noctalia.Noctalia"
+  open-floating true
+  scroll-factor 10
+  default-column-width { fixed 1080; }
+  default-window-height { fixed 920; }
+}
+
 layer-rule {
   match namespace="^noctalia-wallpaper*"
   place-within-backdrop true

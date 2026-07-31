@@ -1,9 +1,9 @@
 layout {
-  gaps 8 // Gap between windows
+  gaps 4 // Gap between windows
   center-focused-column "never" // Don’t auto-center focused column
   border{
-    on
-    width 4
+    off
+    width 2
   }
   focus-ring{
     off

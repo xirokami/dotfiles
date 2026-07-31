@@ -1,17 +1,15 @@
 binds {
-  Mod+Shift+ESCAPE                    { show-hotkey-overlay; }
-
   // ─── Applications ───
   Mod+T                               { spawn "kitty"; }
   Mod+B                               { spawn "zen-browser"; }
   Mod+E                               { spawn "nautilus"; }
 
   // ─── Noctalia ───
-  Mod+Space                           { spawn-sh "noctalia msg panel-toggle launcher"; }
-  Mod+Z                               { spawn-sh "noctalia msg bar-toggle"; }
-  Mod+V                               { spawn-sh "noctalia msg panel-toggle clipboard"; }
-  Mod+Shift+P                         { spawn-sh "noctalia msg suspend"; }
-  Mod+Shift+Q                         { spawn-sh "noctalia msg panel-toggle session"; }
+  Mod+Space                           repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
+  Mod+Z                               repeat=false { spawn-sh "noctalia msg bar-toggle"; }
+  Mod+V                               repeat=false { spawn-sh "noctalia msg panel-toggle clipboard"; }
+  Mod+Shift+P                         repeat=false { spawn-sh "noctalia msg session lock-and-suspend"; }
+  Mod+Shift+Q                         repeat=false { spawn-sh "noctalia msg panel-toggle session"; }
 
   // ─── Media Controls ───
   XF86AudioRaiseVolume                allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
@@ -106,7 +104,8 @@ binds {
 
   // ─── Layout Controls ───
   Mod+C                               { center-column; }
-  Mod+R                               { switch-preset-column-width; }
+  Mod+S                               { switch-preset-column-width; }
+  Mod+A                               { expand-column-to-available-width; }
   Mod+Minus                           { set-column-width "-10%"; }
   Mod+Equal                           { set-column-width "+10%"; }
   Mod+Shift+Minus                     { set-window-height "-10%"; }
@@ -117,19 +116,24 @@ binds {
   Mod+F                               { fullscreen-window; }
   Mod+D                               { maximize-column;}
   Mod+W                               { toggle-column-tabbed-display; }
+ 
+  // ─── Monitor ───
+  Mod+Alt+Up                          { spawn-sh "niri msg output 'eDP-1' transform 'normal'"; }
+  Mod+Alt+Left                        { spawn-sh "niri msg output 'eDP-1' transform '90'"; }
+  Mod+Alt+Down                        { spawn-sh "niri msg output 'eDP-1' transform '180'"; }
+  Mod+Alt+Right                       { spawn-sh "niri msg output 'eDP-1' transform '270'"; }
 
   // ─── Screenshots ───
   Mod+SHIFT+S                         { screenshot; }
-  Ctrl+Shift+2                        { screenshot-screen; }
-  Ctrl+Shift+3                        { screenshot-window; }
-  ALT+0                               { spawn-sh "~/dotfiles/scripts/gsr.sh savea"; }
-  ALT+9                               { spawn-sh "~/dotfiles/scripts/gsr.sh saveb"; }
 
   // ─── Emergency Escape Key ───
   Mod+ESCAPE                          allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
   // ─── Exit / Power ───
-  Ctrl+ALT+Delete                     { quit; }
-  Mod+P                               { power-off-monitors; }
-  Mod+O                               repeat=false { toggle-overview; }
+  Ctrl+ALT+Delete                     repeat=false { quit; }
+  Mod+P                               repeat=false { power-off-monitors; }
+}
+switch-events {
+  lid-close { spawn "niri" "msg" "action" "power-off-monitors"; }
+  lid-open { spawn "niri" "msg" "action" "power-off-monitors"; }
 }

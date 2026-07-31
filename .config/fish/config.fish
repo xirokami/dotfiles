@@ -2,7 +2,6 @@ set -g fish_greeting ''
 set -gx EDITOR nvim
 
 zoxide init fish | source
-starship init fish | source
 
 function spf
     set spf_last_dir "$HOME/.local/state/superfile/lastdir"
@@ -12,12 +11,15 @@ function spf
         rm -f -- "$spf_last_dir" >>/dev/null
     end
 end
+
+alias sn sudoedit
 alias n nvim
 alias ns niri-session
+alias hs start-hyprland
 alias q exit
-alias cdir cd
 alias cd z
 
+alias cpwd "pwd | wl-copy"
 alias ls lsd
 alias l "ls -l"
 alias la "l -a"
@@ -27,14 +29,17 @@ alias mv "mv -i"
 
 alias c cargo
 alias cn "cargo +nightly"
-alias zapret='sudo bash ~/Public/zapret-discord-youtube-linux/service.sh'
+alias zapretbash='sudo bash ~/Public/zapret-discord-youtube-linux/service.sh'
 alias scw "systemctl start warp-svc.service && sleep 1 && warp-cli connect"
+
+abbr s sudo
 
 abbr sc systemctl
 abbr scd systemctl disable
 abbr sce systemctl enable
+abbr scr systemctl restart
 abbr scs systemctl start
-abbr scst systemctl stop
+abbr scst systemctl status
 abbr jc journalctl
 
 abbr g git
@@ -43,7 +48,7 @@ abbr gac "git add . && git commit -m"
 abbr gb "git branch"
 abbr gch "git checkout"
 abbr gc "git commit -m"
-abbr gcl "git clone https://"
+abbr gcl "git clone"
 abbr gclg "git clone https://github.com/"
 abbr gd "git diff"
 abbr gf "git fetch"

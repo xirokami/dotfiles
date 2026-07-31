@@ -40,12 +40,11 @@ start_replay() {
 # Сохранение 1 мин
 save_replay_a() {
   if ! is_recording; then
-    notify-send -u critical -t 2000 '❌ Replay Buffer неактивна'
+    notify-send -u critical -t 2000 '❌ replay buffer неактивна'
     return 1
   fi
 
   local filename="~/Video/$(niri msg focused-window | grep 'App ID' | cut -d '"' -f 2)-$(date +%Y-%m-%d_%H-%M).mp4"
-  # Сигнал для сохранения буфера
   pkill -SIGRTMIN+3 -f gpu-screen-recorder
 
   notify-send -t 2000 "Replay 1мин сохранен: $filename"
@@ -54,7 +53,7 @@ save_replay_a() {
 # Сохранение 5 мин
 save_replay_b() {
   if ! is_recording; then
-    notify-send -t 2000 '❌ Replay Buffer неактивна'
+    notify-send -u critical -t 2000 '❌ replay buffer неактивна'
     return 1
   fi
   local filename="~/Video/$(niri msg focused-window | grep 'App ID' | cut -d '"' -f 2)-$(date +%Y-%m-%d_%H-%M-%S).mp4"
