@@ -42,6 +42,10 @@ abbr scs systemctl start
 abbr scst systemctl status
 abbr jc journalctl
 
+abbr p ping
+abbr pg ping _gateway
+abbr p0 ping 0.0.0.0
+
 abbr g git
 abbr ga "git add"
 abbr gac "git add . && git commit -m"

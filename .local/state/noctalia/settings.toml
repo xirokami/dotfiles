@@ -1,25 +1,38 @@
 config_version = 8
 
 [bar]
-order = [ "bar", "music" ]
+order = [ "bar", "music", "load" ]
 
     [bar.bar]
     background_opacity = 0.4999999888241291
-    center = [ "taskbar" ]
+    concave_edge_corners = false
+    end = [ "privacy", "tray", "network", "bluetooth", "battery" ]
+    margin_ends = 4
+    position = "left"
+    radius_bottom_left = 0
+    radius_top_left = 0
+    show_on_workspace_switch = false
+    start = [ "taskbar" ]
+
+    [bar.load]
+    background_opacity = 0.4999999888241291
+    center = []
     enabled = true
-    end = [ "tray", "network", "bluetooth", "battery" ]
+    end = [ "network_rx", "network_tx" ]
+    margin_edge = 4
     margin_ends = 483
     position = "bottom"
     reserve_space = false
     show_on_workspace_switch = false
     smart_auto_hide = true
-    start = [ "clock", "privacy" ]
+    start = [ "cpu", "ram", "temp", "sysmon" ]
+    widget_spacing = 12
 
     [bar.music]
     background_opacity = 0.4999999888241291
     center = [ "lyrics_2" ]
-    enabled = true
     end = [ "input_volume", "volume" ]
+    margin_edge = 4
     margin_ends = 685
     radius = 16
     reserve_space = false
@@ -28,14 +41,18 @@ order = [ "bar", "music" ]
     start = [ "previous_track", "pause", "next_track" ]
     thickness = 48
 
+        [bar.music.dead_zone.actions]
+        back = "media previous"
+        forward = "media next"
+        right = "panel-toggle control-center media"
+        scroll_down = "volume-down 5"
+        scroll_up = "volume-up 5"
+
 [battery.device."/org/freedesktop/UPower/devices/headset_dev_2C_BE_EE_9E_CE_FF"]
 warning_threshold = 10
 
 [battery.device."/org/freedesktop/UPower/devices/headset_dev_98_34_8C_AF_8D_A4"]
 warning_threshold = 10
-
-[control_center.calendar]
-show_events_card = false
 
 [[control_center.shortcuts]]
 type = "wifi"
@@ -50,10 +67,10 @@ type = "nightlight"
 type = "power_profile"
 
 [[control_center.shortcuts]]
-type = "mic_mute"
+type = "notification"
 
 [[control_center.shortcuts]]
-type = "audio"
+type = "caffeine"
 
 [desktop_widgets]
 schema_version = 2
@@ -140,7 +157,7 @@ widget_order = [
     box_height = 103.0
     box_width = 400.0
     cx = 960.0
-    cy = 892.0
+    cy = 1000.5
     output = "eDP-1"
     rotation = 0.0
     type = "login_box"
@@ -185,10 +202,10 @@ widget_order = [
         show_weather = true
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-    box_height = 0.0
-    box_width = 0.0
+    box_height = 128.0
+    box_width = 288.0
     cx = 960.0
-    cy = 785.5
+    cy = 881.5
     output = "eDP-1"
     rotation = 0.0
     type = "clock"
@@ -203,13 +220,17 @@ temperature_night = 3500
 [notification]
 border = false
 layer = "overlay"
-position = "bottom_right"
+offset_x = 4
+offset_y = 4
+position = "bottom_left"
 show_actions = false
 
 [osd]
-background_opacity = 0.29999999329447746
+background_opacity = 0.4999999888241291
 border = false
-position = "bottom_center"
+offset_x = 4
+offset_y = 4
+position = "bottom_left"
 
 [plugin_settings."alexander/game-launcher"]
 browser_position = "auto"
@@ -227,6 +248,7 @@ font_family = "JetBrainsMono NF"
 input_borders = false
 lang = "ru"
 niri_overview_type_to_launch_enabled = true
+panel_anchor_bar = "bar"
 password_style = "random"
 polkit_agent = true
 popup_borders = false
@@ -237,19 +259,20 @@ settings_show_advanced = true
 
     [shell.panel]
     borders = false
-    clipboard_position = "auto"
+    clipboard_position = "bottom_left"
     control_center_placement = "floating"
     floating_offset = 4
-    launcher_position = "auto"
+    launcher_position = "bottom_left"
     open_near_click_clipboard = true
     open_near_click_control_center = true
     open_near_click_launcher = true
     open_near_click_session = true
     open_near_click_wallpaper = true
-    polkit_position = "auto"
+    polkit_position = "bottom_left"
     session_placement = "floating"
     transparency_mode = "glass"
     wallpaper_placement = "floating"
+    wallpaper_position = "bottom_left"
 
     [shell.screen_corners]
     enabled = true
@@ -352,10 +375,11 @@ font_weight = 600
 scale = 0.90000000000000013
 
 [widget.clock]
-format = "{:%H:%M - %d.%m}"
+anchor = true
+format = "{:%H:%M - %d %m}"
 
 [widget.cpu]
-show_label = false
+display = "graph"
 
 [widget.input_volume]
 show_label = false
@@ -368,6 +392,8 @@ show_icon = false
     Russian = "ru"
 
 [widget.lyrics_2]
+anchor = true
+cover_shape = "rounded"
 enable_scroll = false
 hide_when_paused = true
 type = "h465855hgg/lyrics:lyrics"
@@ -376,11 +402,11 @@ type = "h465855hgg/lyrics:lyrics"
 show_label = false
 
 [widget.network_rx]
-display = "text"
+display = "graph"
 label_min_width = 58
 
 [widget.network_tx]
-display = "text"
+display = "graph"
 
 [widget.next_track]
 glyph = "media-next"
@@ -407,7 +433,7 @@ type = "custom_button"
 hide_inactive = true
 
 [widget.ram]
-show_label = false
+display = "graph"
 
 [widget.spacer_2]
 anchor = true
@@ -415,8 +441,8 @@ capsule_fill = "primary"
 type = "spacer"
 
 [widget.sysmon]
-show_label = false
-stat = "disk_used_pct"
+display = "graph"
+stat = "disk_used"
 
 [widget.taskbar]
 focused_output_only = true
@@ -429,10 +455,11 @@ show_workspace_label = false
 workspace_label_placement = "inside"
 
 [widget.temp]
-show_label = false
+display = "graph"
 
 [widget.tray]
 capsule_fill = "surface_variant"
+detached_panel = true
 drawer = true
 
 [widget.volume]
