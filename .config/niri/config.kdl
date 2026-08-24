@@ -11,4 +11,3 @@ include "./cfg/rules.kdl"
 include "./themes/transparent.kdl"
 
 //noctalia
-include "./noctalia.kdl"

@@ -15,6 +15,8 @@ end
 alias sn sudoedit
 alias n nvim
 alias ns niri-session
+alias us start-umbriel
+alias ur "umbriel msg config-reload"
 alias hs start-hyprland
 alias q exit
 alias cd z
