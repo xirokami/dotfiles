@@ -31,7 +31,7 @@ alias mv "mv -i"
 
 alias c cargo
 alias cn "cargo +nightly"
-alias zapretbash='sudo bash ~/Public/zapret-discord-youtube-linux/service.sh'
+alias zapret 'sudo bash ~/Public/zapret-discord-youtube-linux/service.sh'
 alias scw "systemctl start warp-svc.service && sleep 1 && warp-cli connect"
 
 abbr s sudo

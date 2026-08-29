@@ -1,14 +1,21 @@
 {
   "Applications": [
+    "/home/xiro/.local/share/applications/Deadlock.desktop",
     "/usr/share/applications/steam.desktop",
-    "/usr/share/applications/vesktop.desktop",
-    "/usr/share/applications/zen.desktop",
-    "/usr/share/applications/org.qbittorrent.qBittorrent.desktop",
-    "/usr/local/share/applications/dev.noctalia.Noctalia.desktop",
-    "/usr/share/applications/org.gnome.Nautilus.desktop",
-    "/usr/share/applications/org.telegram.desktop.desktop",
     "/usr/share/applications/tg-ws-proxy.desktop",
+    "/usr/share/applications/org.telegram.desktop.desktop",
+    "/home/xiro/.local/share/applications/DDNet.desktop",
     "/home/xiro/.local/share/applications/Dota 2.desktop",
+    "/usr/share/applications/vesktop.desktop",
+    "/home/xiro/.local/share/applications/Far Far West.desktop",
+    "/usr/share/applications/org.qbittorrent.qBittorrent.desktop",
+    "/usr/share/applications/org.prismlauncher.PrismLauncher.desktop",
+    "/home/xiro/.local/share/applications/Deep Rock Galactic.desktop",
+    "/usr/share/applications/org.gnome.Nautilus.desktop",
+    "/usr/share/applications/codium.desktop",
+    "/home/xiro/.local/share/applications/Porthole - Local Port Sharing.desktop",
+    "/usr/share/applications/zen.desktop",
+    "/usr/local/share/applications/dev.noctalia.Noctalia.desktop",
     "/usr/share/applications/kitty.desktop"
   ]
 }

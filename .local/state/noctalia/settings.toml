@@ -8,15 +8,13 @@ order = [ "bar", "music" ]
     concave_edge_corners = false
     end = [ "privacy", "tray", "bluetooth" ]
     margin_edge = 0
-    margin_ends = 800
-    position = "bottom"
+    margin_ends = 8
+    position = "left"
     radius_bottom_left = 0
-    radius_bottom_right = 0
-    reserve_space = false
+    radius_top_left = 0
     scale = 1.1000000089406967
     shadow = false
-    smart_auto_hide = true
-    start = [ "taskbar" ]
+    start = [ "taskbar", "special-workspaces" ]
     thickness = 42
 
     [bar.music]
@@ -272,7 +270,7 @@ browser_position = "auto"
 download_dir = "~/Pictures/Wallpapers"
 
 [plugins]
-enabled = [ "h465855hgg/lyrics" ]
+enabled = [ "h465855hgg/lyrics", "jamesfeeder/special-workspaces" ]
 
 [shell]
 app_icon_color = "secondary"
@@ -373,7 +371,7 @@ community_palette = "Tokyo Night Moon"
 mode = "dark"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt", "umbriel" ]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "niri", "qt", "umbriel" ]
     community_ids = [ "discord", "telegram", "prismlauncher", "steam" ]
 
 [wallpaper]
@@ -407,7 +405,7 @@ scale = 0.90000000000000013
 
 [widget.clock]
 anchor = true
-format = "{:%H:%M - %d.%m}"
+format = "{:%H:%M - %d %m}"
 
 [widget.cpu]
 display = "graph"
@@ -468,6 +466,9 @@ anchor = true
 capsule_fill = "primary"
 type = "spacer"
 
+[widget.special-workspaces]
+type = "jamesfeeder/special-workspaces:special-workspaces"
+
 [widget.sysmon]
 show_value = true
 stat = "disk_used"
@@ -479,8 +480,6 @@ font_weight = 800
 group_by_workspace = true
 hide_empty_workspaces = true
 inactive_opacity = 0.65000000000000002
-minimal = true
-show_workspace_label = false
 
 [widget.temp]
 display = "graph"
