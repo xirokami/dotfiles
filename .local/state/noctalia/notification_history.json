@@ -1,659 +1,1050 @@
 {
-  "change_serial": 562,
+  "change_serial": 964,
   "entries": [
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 309,
+      "event_serial": 742,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "1 без",
+        "body": "качай пиратку",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787678778419,
+        "expiry_wall_ms": 1793005218297,
         "icon": null,
-        "id": 159,
+        "id": 365,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_bb05609f761aca1f1df9733ebb046cc2.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787678772419,
-        "summary": "LL",
+        "persist_in_history": false,
+        "received_wall_ms": 1793005212297,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 311,
+      "event_serial": 744,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "меня",
+        "body": "я не один",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787678779240,
+        "expiry_wall_ms": 1793005242633,
         "icon": null,
-        "id": 160,
+        "id": 366,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_bb05609f761aca1f1df9733ebb046cc2.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787678773240,
-        "summary": "LL",
+        "persist_in_history": false,
+        "received_wall_ms": 1793005236633,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 313,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787678902551,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 161,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787678900051,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 315,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787678953485,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 162,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787678950985,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 317,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787681313461,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 163,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787681310961,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 319,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787684925316,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 164,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787684922816,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 321,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787685073355,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 165,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787685070855,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 323,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787685087290,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 166,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787685084790,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 325,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша группа проверяет готовность.",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787688794762,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 167,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787688792262,
-        "summary": "Проверка готовности",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 327,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787689565200,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 168,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787689562700,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 329,
+      "event_serial": 747,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "ок",
+        "body": "ща",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787689726380,
+        "expiry_wall_ms": 1793005244119,
         "icon": null,
-        "id": 169,
+        "id": 367,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_c00c06900311f54d5b43d747a9aa70a4.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787689720380,
-        "summary": "Aniki",
+        "persist_in_history": false,
+        "received_wall_ms": 1793005238119,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 331,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша группа проверяет готовность.",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787690447425,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 170,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787690444925,
-        "summary": "Проверка готовности",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 333,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787690533816,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 171,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787690531316,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 335,
+      "event_serial": 750,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "https://modrinth.com/mod/cta",
+        "body": "Отправлен NightCoop-0.1.0-beta.1.zip",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787692936369,
+        "expiry_wall_ms": 1793007209209,
         "icon": null,
-        "id": 172,
+        "id": 368,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
+          "height": 96,
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
+          "row_stride": 384,
+          "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787692930369,
+        "persist_in_history": false,
+        "received_wall_ms": 1793007203209,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 752,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793007500218,
+        "icon": null,
+        "id": 369,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007498218,
+        "summary": "❌ replay buffer неактивна",
+        "timeout": 2000,
+        "urgency": "critical"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 772,
+      "notification": {
+        "actions": [
+          "default",
+          "Действие",
+          "app.show-file-transfers",
+          "Показать подробности"
+        ],
+        "app_name": "org.gnome.Nautilus",
+        "body": "Идёт 1 действие над файлами",
+        "category": "transfer",
+        "desktop_entry": "org.gnome.Nautilus",
+        "expiry_wall_ms": 1793007583031,
+        "icon": null,
+        "id": 370,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007577031,
+        "summary": "Действия над файлами",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 756,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Я не дома",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007606763,
+        "icon": null,
+        "id": 371,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007600763,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 763,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Через минут 10 пойду домой",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007615035,
+        "icon": null,
+        "id": 372,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007609035,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 764,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "40-30 минут я дома",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007625643,
+        "icon": null,
+        "id": 373,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007619643,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 765,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Жди так что",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007632252,
+        "icon": null,
+        "id": 374,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007626252,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 767,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Ты голубой",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007726199,
+        "icon": null,
+        "id": 375,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007720199,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 769,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Нуну",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007746209,
+        "icon": null,
+        "id": 376,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007740209,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 771,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "🌟 Sticker",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793007763213,
+        "icon": null,
+        "id": 377,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_68bc053e6c11cca7ae8552a1a18c6b03.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793007757213,
+        "summary": "илюша",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 774,
+      "notification": {
+        "actions": [],
+        "app_name": "org.gnome.Nautilus",
+        "body": "Все действия над файлами завершены",
+        "category": "transfer.complete",
+        "desktop_entry": "org.gnome.Nautilus",
+        "expiry_wall_ms": 1793008730562,
+        "icon": null,
+        "id": 378,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793008724562,
+        "summary": "Действия над файлами",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 776,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793011171961,
+        "icon": null,
+        "id": 379,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793011169961,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "dismissed",
+      "event_serial": 778,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "мне в войс*?",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793018161099,
+        "icon": null,
+        "id": 380,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_cc996d08b8bc40968b86f04cbeef21e2.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793018155099,
+        "summary": "FreshGL",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 781,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "?",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793018177981,
+        "icon": null,
+        "id": 381,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_cc996d08b8bc40968b86f04cbeef21e2.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793018171981,
+        "summary": "FreshGL",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 786,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "ало",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793024182203,
+        "icon": null,
+        "id": 384,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793024176203,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 785,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793024792938,
+        "icon": null,
+        "id": 385,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793024790938,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_17-26.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 788,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793026970060,
+        "icon": null,
+        "id": 388,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793026968060,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_18-02.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 790,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793027020425,
+        "icon": null,
+        "id": 389,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793027018425,
+        "summary": "Replay 5мин сохранен: ~/Video/-2026-10-26_18-03-38.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 792,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "unban | case 46 **Offender:** vahnin_  <@629316486024003604>\n**Reason:** No reason given, use `?reason 46 <text>` to add one\n**Responsible moderator:** xiro.kami",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793027467566,
+        "icon": null,
+        "id": 390,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_26e0b4870751b06ca5846931d08e258b.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793027461566,
+        "summary": "⁨[/] Туртл⁩ (⁨#лог⁩, ⁨тех отдел⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 794,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "unban | case 47 **Offender:** banderyvez  <@819166057360130109>\n**Reason:** No reason given, use `?reason 47 <text>` to add one\n**Responsible moderator:** xiro.kami",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793027471132,
+        "icon": null,
+        "id": 391,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_26e0b4870751b06ca5846931d08e258b.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793027465132,
+        "summary": "⁨[/] Туртл⁩ (⁨#лог⁩, ⁨тех отдел⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 796,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "за что",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793027623337,
+        "icon": null,
+        "id": 392,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_8779a3a42c01597a93f037b8000b8746.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793027617337,
+        "summary": "макарка",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 798,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793030654528,
+        "icon": null,
+        "id": 395,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793030652528,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_19-04.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 800,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793031033006,
+        "icon": null,
+        "id": 396,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793031031006,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_19-10.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 802,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793031666389,
+        "icon": null,
+        "id": 397,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793031664389,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_19-21.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 804,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793031721251,
+        "icon": null,
+        "id": 398,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793031719251,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_19-21.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 806,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793031942791,
+        "icon": null,
+        "id": 399,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793031940791,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_19-25.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 808,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793034583248,
+        "icon": null,
+        "id": 400,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793034581248,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_20-09.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 810,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793034648013,
+        "icon": null,
+        "id": 401,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793034646013,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-26_20-10.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 813,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "zachto mut",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793041747924,
+        "icon": null,
+        "id": 403,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_318af830c30079665397441ff5f553a5.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793041741924,
         "summary": "vahnin_",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 337,
+      "close_reason": "expired",
+      "event_serial": 815,
       "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "https://modrinth.com/mod/vestalihy/versions",
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
         "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787692982149,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793052950668,
         "icon": null,
-        "id": 173,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
+        "id": 404,
+        "image_data": null,
         "origin": "external",
-        "received_wall_ms": 1787692976149,
-        "summary": "vahnin_",
-        "timeout": 6000,
+        "persist_in_history": false,
+        "received_wall_ms": 1793052948668,
+        "summary": "Replay запущен",
+        "timeout": 2000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 339,
+      "close_reason": "expired",
+      "event_serial": 817,
       "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "https://modrinth.com/mod/irons-artifice",
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
         "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787693005135,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793092830577,
         "icon": null,
-        "id": 174,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
+        "id": 405,
+        "image_data": null,
         "origin": "external",
-        "received_wall_ms": 1787692999135,
-        "summary": "vahnin_",
-        "timeout": 6000,
+        "persist_in_history": false,
+        "received_wall_ms": 1793092828577,
+        "summary": "Replay запущен",
+        "timeout": 2000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 341,
+      "close_reason": "expired",
+      "event_serial": 819,
       "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": ".'",
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
         "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787693458003,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793094363496,
         "icon": null,
-        "id": 175,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c00c06900311f54d5b43d747a9aa70a4.webp",
-          "row_stride": 384,
-          "width": 96
-        },
+        "id": 406,
+        "image_data": null,
         "origin": "external",
-        "received_wall_ms": 1787693452003,
-        "summary": "Aniki",
-        "timeout": 6000,
+        "persist_in_history": false,
+        "received_wall_ms": 1793094361496,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-27_12-46.mp4",
+        "timeout": 2000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 343,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": ";';';",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787693459140,
-        "icon": null,
-        "id": 176,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c00c06900311f54d5b43d747a9aa70a4.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787693453140,
-        "summary": "Aniki",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 345,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": ";';';'",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787693460252,
-        "icon": null,
-        "id": 177,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c00c06900311f54d5b43d747a9aa70a4.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787693454252,
-        "summary": "Aniki",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 347,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": ";';';;';",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787693461703,
-        "icon": null,
-        "id": 178,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c00c06900311f54d5b43d747a9aa70a4.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787693455703,
-        "summary": "Aniki",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 352,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "https://www.dropbox.com/scl/fo/nhimjs63ax31if6r0awl2/AOUOvRYRQEgR8AJs9XMu7rw?rlkey=px5glrsfm96jyb8y5cs5lbgi4&st=mowzfcfn&dl=1",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787696594376,
-        "icon": null,
-        "id": 180,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787696588376,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 357,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "blockfront",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787696606262,
-        "icon": null,
-        "id": 182,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787696600262,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 359,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "and blockfront survival",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787696611397,
-        "icon": null,
-        "id": 183,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787696605397,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 364,
+      "close_reason": "dismissed",
+      "event_serial": 821,
       "notification": {
         "actions": [
           "default",
@@ -663,1231 +1054,510 @@
         "body": "Отправлен image.png",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787699357107,
+        "expiry_wall_ms": 1793098940742,
         "icon": null,
-        "id": 185,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787699351107,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 372,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "Отправлен better-advanced-tooltips-2101.1.0-build.5.jar",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787705564015,
-        "icon": null,
-        "id": 188,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_2951ea711ec8863c3592a6591fe5f51e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787705558015,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 374,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "Отправлен keybindjs-2101-1.0.1.jar",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787705568018,
-        "icon": null,
-        "id": 189,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_2951ea711ec8863c3592a6591fe5f51e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787705562018,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 382,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787761560655,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 192,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787761558155,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 384,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша группа проверяет готовность.",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787761566440,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 193,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787761563940,
-        "summary": "Проверка готовности",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 387,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша группа проверяет готовность.",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787761682494,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 194,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787761679994,
-        "summary": "Проверка готовности",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 388,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша группа проверяет готовность.",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787761684470,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 195,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787761681970,
-        "summary": "Проверка готовности",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 390,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787761785061,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 196,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787761782561,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 392,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша группа проверяет готовность.",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787765608596,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 197,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787765606096,
-        "summary": "Проверка готовности",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 394,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787765683439,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 198,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787765680939,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 399,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "vahnin",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787776714746,
-        "icon": null,
-        "id": 200,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 72,
-          "image_file": "i_15fe7964a3d9c70b8734a45b8928e21e.webp",
-          "row_stride": 288,
-          "width": 72
-        },
-        "origin": "external",
-        "received_wall_ms": 1787776708746,
-        "summary": "vahnin_",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 404,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "Принял ваш запрос дружбы.",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787778806394,
-        "icon": null,
-        "id": 202,
+        "id": 407,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_260ac4cebd6cf3fab0e3e778a1bcffb6.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787778800394,
-        "summary": "banderyvez",
+        "persist_in_history": false,
+        "received_wall_ms": 1793098934742,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 823,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793106665089,
+        "icon": null,
+        "id": 408,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793106663089,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-27_16-11.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 825,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793110880236,
+        "icon": null,
+        "id": 409,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793110878236,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-27_17-21.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 827,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793112286390,
+        "icon": null,
+        "id": 410,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793112284390,
+        "summary": "Replay 5мин сохранен: ~/Video/-2026-10-27_17-44-44.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 829,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793112349927,
+        "icon": null,
+        "id": 411,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793112347927,
+        "summary": "Replay 5мин сохранен: ~/Video/-2026-10-27_17-45-47.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 831,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Вас пригласили в группу",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793120494133,
+        "icon": "/mnt/sdb/SteamLibrary/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 412,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793120491633,
+        "summary": "Приглашение в группу",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 833,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Вас пригласили в группу",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793120498727,
+        "icon": "/mnt/sdb/SteamLibrary/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 413,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793120496227,
+        "summary": "Приглашение в группу",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 835,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Ваша игра готова",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793120741836,
+        "icon": "/mnt/sdb/SteamLibrary/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 414,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793120739336,
+        "summary": "Состояние подбора игры",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 837,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "Ваша игра готова",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793123361808,
+        "icon": "/mnt/sdb/SteamLibrary/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
+        "id": 415,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793123359308,
+        "summary": "Состояние подбора игры",
+        "timeout": 2500,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 839,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793177635838,
+        "icon": null,
+        "id": 416,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793177633838,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 406,
+      "event_serial": 841,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "привет",
+        "body": "даня",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787779008689,
+        "expiry_wall_ms": 1793189565755,
         "icon": null,
-        "id": 203,
+        "id": 417,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_260ac4cebd6cf3fab0e3e778a1bcffb6.webp",
+          "image_file": "i_54e153f15a079825fdae7dc1fcde3ea0.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787779002689,
-        "summary": "Бандера",
+        "persist_in_history": false,
+        "received_wall_ms": 1793189559755,
+        "summary": "reblamerr",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 408,
+      "close_reason": "dismissed",
+      "event_serial": 843,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "друг",
+        "body": "пойдешь дедлок?",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787779010275,
+        "expiry_wall_ms": 1793189568793,
         "icon": null,
-        "id": 204,
+        "id": 418,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_260ac4cebd6cf3fab0e3e778a1bcffb6.webp",
+          "image_file": "i_54e153f15a079825fdae7dc1fcde3ea0.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787779004275,
-        "summary": "Бандера",
+        "persist_in_history": false,
+        "received_wall_ms": 1793189562793,
+        "summary": "reblamerr",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "expired",
-      "event_serial": 410,
+      "close_reason": "closed_by_call",
+      "event_serial": 846,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "Click here to restart",
+        "body": "(",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787780766692,
+        "expiry_wall_ms": 1793189816176,
         "icon": null,
-        "id": 205,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787780760692,
-        "summary": "Vencord has been updated!",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 413,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "тик токи",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787788528005,
-        "icon": null,
-        "id": 206,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787788522005,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 414,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "смотрит уебище",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787788529908,
-        "icon": null,
-        "id": 207,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787788523908,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 416,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "Стикер 😇",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787788541277,
-        "icon": null,
-        "id": 208,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787788535277,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 418,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "ХАХАХА",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787788546570,
-        "icon": null,
-        "id": 209,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787788540570,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 422,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787790981586,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 211,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787790979086,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 424,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787791037020,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 212,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787791034520,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 429,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "Мышка сломалась нахуй",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787793567950,
-        "icon": null,
-        "id": 213,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787793560785,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 431,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "14 смертей сап",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787793636855,
-        "icon": null,
-        "id": 215,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787793630855,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 433,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787793969953,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 216,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787793967453,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 435,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787796080897,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 217,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787796078397,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 437,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787796459891,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 218,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787796457391,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 441,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "Дохлый",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787850411844,
-        "icon": null,
-        "id": 220,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787850405844,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 443,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "Стикер ❤️",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787850441896,
-        "icon": null,
-        "id": 221,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_e60fe5131a3d6b5be75d6224c098179c.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787850435896,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 445,
-      "notification": {
-        "actions": [
-          "default",
-          "Действие"
-        ],
-        "app_name": "qBittorrent",
-        "body": "'Cyberpunk 2077 [Repack] by Wanterlude' has finished downloading.",
-        "category": null,
-        "desktop_entry": "org.qbittorrent.qBittorrent",
-        "expiry_wall_ms": 1787851431704,
-        "icon": "qbittorrent",
-        "id": 222,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787851425704,
-        "summary": "Download completed",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 447,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787873207869,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 223,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787873205369,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 449,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "идиоты",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787876184789,
-        "icon": null,
-        "id": 224,
+        "id": 419,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_f1dec9d7ea1d84216d0f95a36badc6bc.webp",
+          "image_file": "i_54e153f15a079825fdae7dc1fcde3ea0.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787876178202,
-        "summary": "⁨максим петух⁩ (⁨voice⁩, ⁨Голосовые каналы⁩)",
+        "persist_in_history": false,
+        "received_wall_ms": 1793189810176,
+        "summary": "reblamerr",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 451,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787876559314,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 225,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787876556814,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 454,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879330949,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 226,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879328449,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 456,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879332702,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 227,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879330202,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 457,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879334629,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 228,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879332129,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 459,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879340632,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 229,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879338132,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 462,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879411078,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 230,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879408578,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 463,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879412712,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 231,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879410212,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 465,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787879423254,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 232,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787879420754,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 467,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787880179171,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 233,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787880176671,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 471,
+      "event_serial": 848,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "Отправлен i-robot-can-you-gb-692961-my-dub.mp4",
+        "body": "ща",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787883639748,
+        "expiry_wall_ms": 1793200306019,
         "icon": null,
-        "id": 235,
+        "id": 420,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_518561dd9a83da1627e2a71315b089a9.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787883633748,
-        "summary": "dahoh316",
+        "persist_in_history": false,
+        "received_wall_ms": 1793200300019,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 473,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "Фотография",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787884299980,
-        "icon": null,
-        "id": 236,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_d8d79ea8c7b02747daa9087650eabd50.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787884293980,
-        "summary": "макарка",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 475,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "пиздец",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787884308502,
-        "icon": null,
-        "id": 237,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_d8d79ea8c7b02747daa9087650eabd50.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787884302502,
-        "summary": "макарка",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 477,
+      "event_serial": 850,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "ofc",
+        "body": "ко мне",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787928587912,
+        "expiry_wall_ms": 1793200330086,
         "icon": null,
-        "id": 238,
+        "id": 421,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787928581912,
-        "summary": "LL",
+        "persist_in_history": false,
+        "received_wall_ms": 1793200324086,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 479,
+      "event_serial": 852,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "даня",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793200346933,
+        "icon": null,
+        "id": 422,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793200340933,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 854,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "вниз",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793200358141,
+        "icon": null,
+        "id": 423,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793200352141,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 857,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "скоро приду",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793200390696,
+        "icon": null,
+        "id": 424,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793200384696,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 859,
       "notification": {
         "actions": [
           "default",
@@ -1897,639 +1567,111 @@
         "body": "щас",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787928588555,
+        "expiry_wall_ms": 1793217816029,
         "icon": null,
-        "id": 239,
+        "id": 425,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787928582555,
-        "summary": "LL",
+        "persist_in_history": false,
+        "received_wall_ms": 1793217810029,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 481,
+      "close_reason": "expired",
+      "event_serial": 861,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "я сдевушкой",
+        "body": "подожди немного",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787928591788,
+        "expiry_wall_ms": 1793217821076,
         "icon": null,
-        "id": 240,
+        "id": 426,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
           "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
+          "image_file": "i_9642d8a75f75f50edc4767d98436c651.webp",
           "row_stride": 384,
           "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787928585788,
-        "summary": "LL",
+        "persist_in_history": false,
+        "received_wall_ms": 1793217815076,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 483,
+      "close_reason": "expired",
+      "event_serial": 863,
       "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "nf cer",
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
         "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787928600392,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793217951852,
         "icon": null,
-        "id": 241,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
+        "id": 427,
+        "image_data": null,
         "origin": "external",
-        "received_wall_ms": 1787928594392,
-        "summary": "LL",
-        "timeout": 6000,
+        "persist_in_history": false,
+        "received_wall_ms": 1793217949852,
+        "summary": "Replay 5мин сохранен: ~/Video/-2026-10-28_23-05-49.mp4",
+        "timeout": 2000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 485,
+      "close_reason": "expired",
+      "event_serial": 865,
       "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "fта сука",
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
         "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787928602685,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793217954322,
         "icon": null,
-        "id": 242,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787928596685,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 487,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "она меня с 10 утра будит",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787928608761,
-        "icon": null,
-        "id": 243,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787928602761,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 491,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "Ч весь день не спал",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787928846743,
-        "icon": null,
-        "id": 245,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_146805c405dc74a97ed2cbf46a363e37.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787928840743,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 493,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "АХВАХ",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787929013564,
-        "icon": null,
-        "id": 246,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787929007564,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 495,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787929275446,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 247,
+        "id": 428,
         "image_data": null,
         "origin": "external",
-        "received_wall_ms": 1787929272946,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
+        "persist_in_history": false,
+        "received_wall_ms": 1793217952322,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-28_23-05.mp4",
+        "timeout": 2000,
         "urgency": "normal"
       },
-      "seen": false
+      "seen": true
     },
     {
       "active": false,
-      "close_reason": "expired",
-      "event_serial": 497,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787931560922,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 248,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787931558422,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 499,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "4 минуты",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787934980065,
-        "icon": null,
-        "id": 249,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787934974065,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 501,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "еще",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787934981191,
-        "icon": null,
-        "id": 250,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787934975191,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 503,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "заканчиваю",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787934982527,
-        "icon": null,
-        "id": 251,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787934976527,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 505,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "у меня старлинк работает",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787934989561,
-        "icon": null,
-        "id": 252,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_c4b6f9d4c81515fe4c0d6ec35aa6b128.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787934983561,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 507,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936248739,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 254,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936246239,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 509,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936262538,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 255,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936260022,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 511,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936386664,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 256,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936384164,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 513,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936415278,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 257,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936412778,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 515,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936426006,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 258,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936423506,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 517,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Вас пригласили в группу",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936584278,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 259,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936581778,
-        "summary": "Приглашение в группу",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 519,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936705619,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 260,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936703119,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 521,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787936881618,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 261,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787936879118,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "expired",
-      "event_serial": 523,
-      "notification": {
-        "actions": [],
-        "app_name": "notify-send",
-        "body": "Ваша игра готова",
-        "category": null,
-        "desktop_entry": null,
-        "expiry_wall_ms": 1787940883961,
-        "icon": "/mnt/steamapps/steamapps/common/dota 2 beta/game/dota/resource/game-icon.bmp",
-        "id": 262,
-        "image_data": null,
-        "origin": "external",
-        "received_wall_ms": 1787940881461,
-        "summary": "Состояние подбора игры",
-        "timeout": 2500,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 525,
-      "notification": {
-        "actions": [
-          "default",
-          "View"
-        ],
-        "app_name": "vesktop",
-        "body": "викин рисунок",
-        "category": null,
-        "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787947857687,
-        "icon": null,
-        "id": 263,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 96,
-          "image_file": "i_e214350d8acfd55c1dabc17e0314a4c0.webp",
-          "row_stride": 384,
-          "width": 96
-        },
-        "origin": "external",
-        "received_wall_ms": 1787947851687,
-        "summary": "LL",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 527,
+      "close_reason": "dismissed",
+      "event_serial": 867,
       "notification": {
         "actions": [
           "default",
@@ -2539,22 +1681,496 @@
         "body": "Отправлен image.png",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787949530448,
+        "expiry_wall_ms": 1793222810197,
         "icon": null,
-        "id": 265,
+        "id": 429,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
-          "height": 72,
-          "image_file": "i_be50b28748ebb834a68340e8759aea7d.webp",
-          "row_stride": 288,
-          "width": 72
+          "height": 96,
+          "image_file": "i_811ba25f8dbcc8ecfbb96754618db87b.webp",
+          "row_stride": 384,
+          "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787949524448,
-        "summary": "vahnin_",
+        "persist_in_history": false,
+        "received_wall_ms": 1793222804197,
+        "summary": "Дэбшрское",
         "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 869,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793272871245,
+        "icon": null,
+        "id": 430,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793272869245,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 871,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793273665002,
+        "icon": null,
+        "id": 431,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793273663002,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 874,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "👋 Welcome to **Zik's Dev Team**, Elekat! Visit <https://blox.link/dashboard/user/verifications/verify?page=username> to change your account.",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793273978528,
+        "icon": null,
+        "id": 432,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_a4e7bb46007ec6006aa3505412155a16.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793273972528,
+        "summary": "Bloxlink",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 876,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793276417282,
+        "icon": null,
+        "id": 433,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793276415282,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 878,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793276466472,
+        "icon": null,
+        "id": 434,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793276464472,
+        "summary": "Replay 1мин сохранен: ~/Video/-2026-10-29_15-21.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 880,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793279929044,
+        "icon": null,
+        "id": 435,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793279927044,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 882,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793285278654,
+        "icon": null,
+        "id": 436,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793285276654,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 884,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "что случилось?",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793295291488,
+        "icon": null,
+        "id": 437,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_81dd5943a1293a0bda66f6871d1d7527.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793295285488,
+        "summary": "dahoh316",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 887,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "### Breaking change: Umbriel action arguments are now separate words \n⁨@Umbriel⁩ \n\nActions no longer use ⁨`name:argument`⁩. The argument now follows the action name after a space, and the same syntax works in your config and with ⁨`umbriel msg`⁩.\n\nFor most configs, the update is simply **replacing the ⁨`:`⁩ after the action name with a space**:\n\n⁨```toml\n\"Mod+Return\" = \"spawn kitty\"                     # was \"spawn:kitty\"\n\"Mod+1\"      = \"workspace-switch 1\"              # was \"workspace-switch:1\"\n\"Mod+M\"      = \"workspace-set-layout master\"     # was \"workspace-set-layout:master\"\n```⁩\n\nA few actions that took several values now use separate words, and some use an option flag:\n\n⁨```toml\n\"Mod+Shift+1\" = \"workspace-switch 1 --output DP-1\"   # was \"workspace-switch:1/DP-1\"\n\"Mod+Tab\"     = \"workspace-set-layout toggle scrolling master\"\n                                                     # was \"workspace-set-layout:toggle:scrolling,master\"\n```⁩\n\n- To pick a workspace whose name is only digi",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793298374425,
+        "icon": null,
+        "id": 438,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_4f71be0bba777058a7bfa9652d2875f6.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793298368425,
+        "summary": "⁨Lemmy⁩ (⁨#📢-important⁩, ⁨FEEDS⁩)",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 889,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793310028281,
+        "icon": null,
+        "id": 439,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793310026281,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 891,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "Click here to restart",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793310834418,
+        "icon": null,
+        "id": 442,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793310828418,
+        "summary": "Vencord has been updated!",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": true
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 893,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793350965753,
+        "icon": null,
+        "id": 443,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793350963753,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 896,
+      "notification": {
+        "actions": [],
+        "app_name": "Goverlay",
+        "body": "No configuration files located, creating files and folders.",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793352180649,
+        "icon": "/usr/share/icons/hicolor/128x128/apps/io.github.benjamimgois.goverlay.png",
+        "id": 444,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793352175649,
+        "summary": "Goverlay",
+        "timeout": 5000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 897,
+      "notification": {
+        "actions": [],
+        "app_name": "Goverlay",
+        "body": "No configuration files located for vkbasalt, creating files and folders.",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793352180650,
+        "icon": "/usr/share/icons/hicolor/128x128/apps/io.github.benjamimgois.goverlay.png",
+        "id": 445,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793352175650,
+        "summary": "Goverlay",
+        "timeout": 5000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 899,
+      "notification": {
+        "actions": [],
+        "app_name": "Goverlay",
+        "body": "vkBasalt enabled globally",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793352415820,
+        "icon": "/usr/share/icons/hicolor/128x128/apps/io.github.benjamimgois.goverlay.png",
+        "id": 446,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793352410820,
+        "summary": "Goverlay",
+        "timeout": 5000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 902,
+      "notification": {
+        "actions": [],
+        "app_name": "Goverlay",
+        "body": "MangoHud enabled for Cyberpunk 2077",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793352517649,
+        "icon": "/usr/share/icons/hicolor/128x128/apps/io.github.benjamimgois.goverlay.png",
+        "id": 447,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793352512649,
+        "summary": "Goverlay",
+        "timeout": 5000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 903,
+      "notification": {
+        "actions": [],
+        "app_name": "Goverlay",
+        "body": "vkBasalt enabled for Cyberpunk 2077",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793352519512,
+        "icon": "/usr/share/icons/hicolor/128x128/apps/io.github.benjamimgois.goverlay.png",
+        "id": 448,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793352514512,
+        "summary": "Goverlay",
+        "timeout": 5000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 905,
+      "notification": {
+        "actions": [],
+        "app_name": "Goverlay",
+        "body": "vkBasalt disabled for Cyberpunk 2077",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793352619709,
+        "icon": "/usr/share/icons/hicolor/128x128/apps/io.github.benjamimgois.goverlay.png",
+        "id": 449,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793352614709,
+        "summary": "Goverlay",
+        "timeout": 5000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 907,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793353702989,
+        "icon": null,
+        "id": 450,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793353700989,
+        "summary": "Replay запущен",
+        "timeout": 2000,
         "urgency": "normal"
       },
       "seen": false
@@ -2562,220 +2178,32 @@
     {
       "active": false,
       "close_reason": "closed_by_call",
-      "event_serial": 531,
+      "event_serial": 912,
       "notification": {
         "actions": [
           "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
+          "View"
         ],
-        "app_name": "Telegram Desktop",
-        "body": "че эо",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787951394900,
+        "app_name": "vesktop",
+        "body": "(KINDASPOOW",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793355804579,
         "icon": null,
-        "id": 266,
+        "id": 451,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
-          "height": 64,
-          "image_file": "i_f7ab21ce2c58720b65e1e034fd79af10.webp",
-          "row_stride": 256,
-          "width": 64
+          "height": 96,
+          "image_file": "i_9f0f16a63c3c8358cb7cf82d072af84b.webp",
+          "row_stride": 384,
+          "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787951388900,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 532,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "это",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787951395657,
-        "icon": null,
-        "id": 267,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_f7ab21ce2c58720b65e1e034fd79af10.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787951389657,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 533,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "такое",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787951396194,
-        "icon": null,
-        "id": 268,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_f7ab21ce2c58720b65e1e034fd79af10.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787951390194,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 546,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "а как",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787951483703,
-        "icon": null,
-        "id": 272,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_f7ab21ce2c58720b65e1e034fd79af10.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787951477703,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 547,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "мне",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787951484629,
-        "icon": null,
-        "id": 273,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_f7ab21ce2c58720b65e1e034fd79af10.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787951478629,
-        "summary": "илюша",
-        "timeout": 6000,
-        "urgency": "normal"
-      },
-      "seen": false
-    },
-    {
-      "active": false,
-      "close_reason": "closed_by_call",
-      "event_serial": 548,
-      "notification": {
-        "actions": [
-          "default",
-          "Перейти",
-          "mail-mark-read",
-          "Пометить как прочитанное",
-          "inline-reply",
-          "Ответить"
-        ],
-        "app_name": "Telegram Desktop",
-        "body": "ее скачать то",
-        "category": "im.received",
-        "desktop_entry": "org.telegram.desktop",
-        "expiry_wall_ms": 1787951485312,
-        "icon": null,
-        "id": 274,
-        "image_data": {
-          "bits_per_sample": 8,
-          "channels": 4,
-          "has_alpha": true,
-          "height": 64,
-          "image_file": "i_f7ab21ce2c58720b65e1e034fd79af10.webp",
-          "row_stride": 256,
-          "width": 64
-        },
-        "origin": "external",
-        "received_wall_ms": 1787951479312,
-        "summary": "илюша",
+        "persist_in_history": false,
+        "received_wall_ms": 1793355798579,
+        "summary": "ANIKI",
         "timeout": 6000,
         "urgency": "normal"
       },
@@ -2784,37 +2212,678 @@
     {
       "active": false,
       "close_reason": "expired",
-      "event_serial": 556,
+      "event_serial": 911,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793356057082,
+        "icon": null,
+        "id": 452,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793356055082,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 915,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793364745691,
+        "icon": null,
+        "id": 453,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793364743691,
+        "summary": "Replay остановлен",
+        "timeout": 2000,
+        "urgency": "critical"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 916,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793364746714,
+        "icon": null,
+        "id": 454,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793364744714,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 918,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793367734288,
+        "icon": null,
+        "id": 455,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793367732288,
+        "summary": "Replay 1мин сохранен: ~/Video/kitty-2026-10-30_16-42.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 920,
       "notification": {
         "actions": [
           "default",
           "View"
         ],
         "app_name": "vesktop",
-        "body": "https://cdn.discordapp.com/attachments/974329090058379294/1536392811325169685/image0.gif",
+        "body": "LFYZ",
         "category": null,
         "desktop_entry": "vesktop",
-        "expiry_wall_ms": 1787959233357,
+        "expiry_wall_ms": 1793369507610,
         "icon": null,
-        "id": 277,
+        "id": 456,
         "image_data": {
           "bits_per_sample": 8,
           "channels": 4,
           "has_alpha": true,
-          "height": 72,
-          "image_file": "i_be50b28748ebb834a68340e8759aea7d.webp",
-          "row_stride": 288,
-          "width": 72
+          "height": 96,
+          "image_file": "i_9f0f16a63c3c8358cb7cf82d072af84b.webp",
+          "row_stride": 384,
+          "width": 96
         },
         "origin": "external",
-        "received_wall_ms": 1787959227357,
-        "summary": "vahnin_",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369501610,
+        "summary": "ANIKI",
         "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 923,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "даня",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793369510978,
+        "icon": null,
+        "id": 457,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_9f0f16a63c3c8358cb7cf82d072af84b.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369504978,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 940,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Чухня",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369958004,
+        "icon": null,
+        "id": 458,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369952004,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 941,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Ты где",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369964788,
+        "icon": null,
+        "id": 459,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369958788,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 942,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Чухня",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369968261,
+        "icon": null,
+        "id": 460,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369962261,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 943,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Ты где",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369972186,
+        "icon": null,
+        "id": 461,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369966186,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 944,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Чухня",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369975493,
+        "icon": null,
+        "id": 462,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369969493,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 945,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Ты где",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369979033,
+        "icon": null,
+        "id": 463,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369973033,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 946,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Чухня",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369982047,
+        "icon": null,
+        "id": 464,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369976047,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 947,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Ты где",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793369987936,
+        "icon": null,
+        "id": 465,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_0e12f9b0c939c36eaa8aa7872c658265.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793369981936,
+        "summary": "пашенька",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "dismissed",
+      "event_serial": 949,
+      "notification": {
+        "actions": [
+          "default",
+          "Open",
+          "mail-mark-read",
+          "Mark as read",
+          "inline-reply",
+          "Reply"
+        ],
+        "app_name": "Telegram Desktop",
+        "body": "Voice message",
+        "category": "im.received",
+        "desktop_entry": "org.telegram.desktop",
+        "expiry_wall_ms": 1793373168742,
+        "icon": null,
+        "id": 466,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 64,
+          "image_file": "i_81e7d5b89ab9332239e3f9e8ea07cce1.webp",
+          "row_stride": 256,
+          "width": 64
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793373162742,
+        "summary": "тимурка",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 952,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793374178881,
+        "icon": null,
+        "id": 467,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793374176881,
+        "summary": "Replay остановлен",
+        "timeout": 2000,
+        "urgency": "critical"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 953,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793374179901,
+        "icon": null,
+        "id": 468,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793374177901,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 955,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793374445559,
+        "icon": null,
+        "id": 469,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793374443559,
+        "summary": "Replay 1мин сохранен: ~/Video/kitty-2026-10-30_18-34.mp4",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 957,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793389547600,
+        "icon": null,
+        "id": 470,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793389545600,
+        "summary": "Replay запущен",
+        "timeout": 2000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 959,
+      "notification": {
+        "actions": [],
+        "app_name": "CachyOS Update",
+        "body": "Reboot is recommended due to the upgrade of core system package(s).",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793390723776,
+        "icon": "system-reboot",
+        "id": 471,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793390713776,
+        "summary": "Reboot recommended!",
+        "timeout": 10000,
+        "urgency": "critical"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "closed_by_call",
+      "event_serial": 962,
+      "notification": {
+        "actions": [
+          "default",
+          "View"
+        ],
+        "app_name": "vesktop",
+        "body": "скорее нет",
+        "category": null,
+        "desktop_entry": "vesktop",
+        "expiry_wall_ms": 1793397307572,
+        "icon": null,
+        "id": 472,
+        "image_data": {
+          "bits_per_sample": 8,
+          "channels": 4,
+          "has_alpha": true,
+          "height": 96,
+          "image_file": "i_05ef52d269c0578d6b6950aa7b4d9bdd.webp",
+          "row_stride": 384,
+          "width": 96
+        },
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793397301572,
+        "summary": "ANIKI",
+        "timeout": 6000,
+        "urgency": "normal"
+      },
+      "seen": false
+    },
+    {
+      "active": false,
+      "close_reason": "expired",
+      "event_serial": 964,
+      "notification": {
+        "actions": [],
+        "app_name": "notify-send",
+        "body": "",
+        "category": null,
+        "desktop_entry": null,
+        "expiry_wall_ms": 1793397534128,
+        "icon": null,
+        "id": 473,
+        "image_data": null,
+        "origin": "external",
+        "persist_in_history": false,
+        "received_wall_ms": 1793397532128,
+        "summary": "Replay запущен",
+        "timeout": 2000,
         "urgency": "normal"
       },
       "seen": false
     }
   ],
-  "next_id": 280,
+  "next_id": 474,
   "version": 2
 }

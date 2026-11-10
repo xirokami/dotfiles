@@ -1,4 +1,5 @@
 set -g fish_greeting ''
+set -gx YDOTOOL_SOCKET "$XDG_RUNTIME_DIR/.ydotool_socket"
 set -gx EDITOR nvim
 
 zoxide init fish | source
@@ -31,7 +32,9 @@ alias mv "mv -i"
 
 alias c cargo
 alias cn "cargo +nightly"
-alias zapret 'sudo bash ~/Public/zapret-discord-youtube-linux/service.sh'
+alias zapret "sudo bash ~/Public/zapret-discord-youtube-linux/service.sh"
+alias gsr "bash ~/scripts/gsr.sh"
+alias zed "zeditor ./"
 alias scw "systemctl start warp-svc.service && sleep 1 && warp-cli connect"
 
 abbr s sudo

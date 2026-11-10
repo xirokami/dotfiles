@@ -2,14 +2,26 @@
 blur = true
 
 [[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+# default_floating = true
+default_floating_size_px = { width = 1020, height = 900 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+
+[[window_rule]]
 match.title = "^notificationtoasts_.+_desktop"
 default_position = { x = 0, y = 0, anchor = "bottom_right" }
 default_focused = false
 default_pinned = true
-
-[[window_rule]]
-match.app_id = "^(steam_app_[0-9]+|gamescope)$"
-vrr = "always"
 
 [[window_rule]]
 match.app_id = "^steam_app_[0-9]+$"
@@ -19,17 +31,12 @@ hdr = "fullscreen"
 match.title = "^(Open File|Select|Choose a wallpaper|Open Folder|Save As|Library|Choose Where to Download|File Operation Progress|Rename|Copy Files|Move Files|Search Files)"
 default_floating = true
 
-[[window_rule]]
-match.app_id = "^dev.noctalia.Noctalia$"
-default_floating = true
-default_size = [1020, 900]
 
 [[window_rule]]
-match.app_id = "^dev.noctalia.UmbrielSharePicker$"
-default_floating = true
-default_size = [800, 600]
+match.is_pinned = true
+border_color_focused = "#c9c7b6FF"
 
-[[layer_rule]]
-match.namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
-blur = true
-blur_ignore_alpha = 0.5
+# [[layer_rule]]
+# match.namespace="^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+# blur = true
+# blur_ignore_alpha = 0.1
