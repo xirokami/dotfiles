@@ -86,7 +86,8 @@ brightness = 1.05               # 0.0-2.0
 contrast = 1                 # 0.0-2.0
 saturation = 1.3               # 0.0-2.0
 [appearance.shadow]
-enabled = false
+enabled = true
+softness = 40
 
 
 # Optional title bar with modifier-free dragging and floating frame resizing.
@@ -413,7 +414,7 @@ default_pinned = true
 [[layer_rule]]
 match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^\"]*)$"
 blur = true
-blur_ignore_alpha = 0.5
+blur_ignore_alpha = 0.1
 blur_popups = true
 
 # Panels, the dock, notifications and OSDs open over windows, so they blur the

@@ -1,24 +1,24 @@
 {
   "Applications": [
-    "/usr/share/applications/org.telegram.desktop.desktop",
-    "/usr/share/applications/r2modman.desktop",
-    "/usr/share/applications/steam.desktop",
-    "/home/xiro/.local/share/applications/Risk of Rain 2.desktop",
     "/usr/share/applications/zen.desktop",
-    "/usr/share/applications/vesktop.desktop",
+    "/usr/share/applications/steam.desktop",
     "/var/lib/flatpak/exports/share/applications/org.vinegarhq.Sober.desktop",
+    "/usr/share/applications/org.telegram.desktop.desktop",
+    "/usr/share/applications/org.prismlauncher.PrismLauncher.desktop",
+    "/home/xiro/.local/share/applications/Risk of Rain 2.desktop",
+    "/usr/share/applications/r2modman.desktop",
+    "/home/xiro/.local/share/applications/io.github.eugeniosegala.mako.desktop",
+    "/usr/share/applications/vesktop.desktop",
+    "/usr/share/applications/dev.zed.Zed.desktop",
+    "/usr/share/applications/cachyos-hello.desktop",
     "/home/xiro/.local/share/applications/DELTARUNE.desktop",
     "/usr/share/applications/helium.desktop",
     "/usr/share/applications/signalrgb.desktop",
     "/home/xiro/.local/share/applications/Dota 2.desktop",
     "/home/xiro/.local/share/applications/Deadlock.desktop",
     "/usr/share/applications/vicinae.desktop",
-    "/usr/share/applications/dev.zed.Zed.desktop",
     "/usr/share/applications/tg-ws-proxy.desktop",
     "/usr/share/applications/qv4l2.desktop",
-    "/usr/share/applications/io.github.benjamimgois.goverlay.desktop",
-    "/usr/share/applications/com.vysp3r.ProtonPlus.desktop",
-    "/usr/share/applications/overlayed.desktop",
-    "/usr/share/applications/kitty.desktop"
+    "/usr/share/applications/io.github.benjamimgois.goverlay.desktop"
   ]
 }

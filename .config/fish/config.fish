@@ -1,80 +1,87 @@
-# ~/.local/bin on PATH for every shell, not only interactive: tools dropped in
-# there (claude, oh-my-posh) work, and the ryoku-fastfetch wrapper below
-# resolves. fish_add_path is idempotent.
-if test -d $HOME/.local/bin
-    fish_add_path $HOME/.local/bin
-end
+set -g fish_greeting ''
+set -gx EDITOR nvim
 
-# point `go install` and `cargo install` at ~/.local/bin, and keep an existing
-# editor choice.
-set -gx GOBIN $HOME/.local/bin
-set -gx CARGO_INSTALL_ROOT $HOME/.local
-set -q EDITOR; or set -gx EDITOR nvim
-set -q VISUAL; or set -gx VISUAL nvim
+zoxide init fish | source
 
-if status is-interactive
-    set -g fish_greeting
-
-    # legible fish syntax colours. fish applies a palette-tied default before
-    # config.fish runs (in our case with a malformed flag that made typed input
-    # the same colour as the background). pin a fixed scheme unconditionally so
-    # it always wins, regardless of the palette.
-    set -g fish_color_normal F1F3E4
-    set -g fish_color_command e2342a
-    set -g fish_color_keyword e83b30
-    set -g fish_color_param F1F3E4
-    set -g fish_color_option CCD0CF
-    set -g fish_color_quote A3C293
-    set -g fish_color_redirection 8AA9CC
-    set -g fish_color_end e83b30
-    set -g fish_color_error FF6B6B
-    set -g fish_color_comment 949699
-    set -g fish_color_operator 93D4E0
-    set -g fish_color_escape 93D4E0
-    set -g fish_color_autosuggestion 949699
-
-    # branded system readout on terminal open.
-    if command -v ryoku-fastfetch >/dev/null 2>&1
-        ryoku-fastfetch
-    end
-
-    # prompt.
-    if command -v starship >/dev/null 2>&1
-        starship init fish | source
-    end
-
-    # directory jumper: hook `cd` into zoxide so plain `cd` learns and jumps to
-    # frecent dirs (`cdi` for an interactive pick).
-    if command -v zoxide >/dev/null 2>&1
-        zoxide init fish --cmd cd | source
-    end
-
-    # runtime version manager: shims + per-project tool versions.
-    if command -v mise >/dev/null 2>&1
-        mise activate fish | source
-    end
-
-    # fzf walks the tree via fd when present.
-    if command -v fd >/dev/null 2>&1
-        set -gx FZF_DEFAULT_COMMAND 'fd --hidden --follow --exclude .git'
-        set -gx FZF_CTRL_T_COMMAND $FZF_DEFAULT_COMMAND
-        set -gx FZF_ALT_C_COMMAND 'fd --type d --hidden --follow --exclude .git'
-    end
-
-    # fzf keys: Ctrl-R history, Ctrl-T files, Alt-C cd.
-    if command -v fzf >/dev/null 2>&1
-        fzf --fish | source
-    end
-
-    # eza listings.
-    if command -v eza >/dev/null 2>&1
-        alias ls 'eza -lh --group-directories-first --icons=auto'
-        alias lsa 'ls -a'
-        alias lt 'eza --tree --level=2 --long --icons --git'
-        alias lta 'lt -a'
+function spf
+    set spf_last_dir "$HOME/.local/state/superfile/lastdir"
+    command spf $argv
+    if test -f "$spf_last_dir"
+        source "$spf_last_dir"
+        rm -f -- "$spf_last_dir" >>/dev/null
     end
 end
 
-# user overrides: ~/.config/fish/user.fish is never shipped, never touched on
-# update, and loads last so your stuff wins.
-test -f $__fish_config_dir/user.fish && source $__fish_config_dir/user.fish
+alias sn sudoedit
+alias n nvim
+alias ns niri-session
+alias us start-umbriel
+alias ur "umbriel msg config-reload"
+alias hs start-hyprland
+alias q exit
+alias zed 'zeditor ./'
+alias cd z
+
+alias cpwd "pwd | wl-copy"
+alias ls lsd
+alias l "ls -l"
+alias la "l -a"
+
+alias mkdir "mkdir -p"
+alias mv "mv -i"
+
+alias c cargo
+alias cn "cargo +nightly"
+alias zapret 'sudo bash ~/Public/zapret-discord-youtube-linux/service.sh'
+alias scw "systemctl start warp-svc.service && sleep 1 && warp-cli connect"
+alias gsr "bash ~/scripts/gsr.sh"
+
+abbr s sudo
+
+abbr sc systemctl
+abbr scd systemctl disable
+abbr sce systemctl enable
+abbr scr systemctl restart
+abbr scs systemctl start
+abbr scst systemctl status
+abbr jc journalctl
+
+abbr p ping
+abbr pg ping _gateway
+abbr p0 ping 0.0.0.0
+
+abbr g git
+abbr ga "git add"
+abbr gac "git add . && git commit -m"
+abbr gb "git branch"
+abbr gch "git checkout"
+abbr gc "git commit -m"
+abbr gcl "git clone"
+abbr gclg "git clone https://github.com/"
+abbr gd "git diff"
+abbr gf "git fetch"
+abbr gl "git log"
+abbr gm "git merge"
+abbr gpull "git pull"
+abbr gpush "git push"
+abbr gr "git rebase"
+abbr grm "git remote"
+abbr gs "git status"
+abbr gsh "git show"
+abbr gst "git stash"
+
+abbr w warp-cli
+abbr wc warp-cli connect
+abbr wd warp-cli disconnect
+abbr ws warp-cli status
+
+# Fix emoji and others rendering
+set -g fish_emoji_width 2
+set -g fish_cursor_insert line
+set -g fish_cursor_replace_one underscore
+
+# Vi key bindings
+# set -g fish_key_bindings fish_vi_key_bindings
+
+# Created by `pipx` on 2026-05-18 09:45:44
+set PATH $PATH /home/xiro/.local/bin

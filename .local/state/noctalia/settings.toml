@@ -1,44 +1,32 @@
-config_version = 16
+config_version = 20
 
 [bar]
-order = [ "bar", "music" ]
+order = [ "bar_scrolling", "bar_stacking" ]
 
-    [bar.bar]
+    [bar.bar_scrolling]
     background_opacity = 0.4999999888241291
-    center = [ "taskbar" ]
+    center = []
     concave_edge_corners = false
-    end = [ "tray", "text_2", "clock" ]
+    end = [ "tray", "spacer_2", "date", "clock" ]
     margin_ends = 8
     panel_overlap = 0
-    position = "bottom"
-    radius = 18
+    position = "left"
     radius_bottom_left = 0
-    radius_bottom_right = 0
-    scale = 1.1000000089406967
+    radius_top_left = 0
     shadow = false
-    start = []
+    start = [ "taskbar" ]
     thickness = 42
 
-    [bar.music]
-    background_opacity = 0.4999999888241291
-    center = [ "lyrics_2" ]
-    enabled = false
-    end = [ "input_volume", "volume" ]
-    margin_edge = 4
-    margin_ends = 780
-    radius = 16
+    [bar.bar_stacking]
+    background_opacity = 0.0
+    center = []
+    end = [ "tray", "clock", "spacer_3" ]
+    margin_ends = 0
+    padding = 8
+    position = "bottom"
     reserve_space = false
-    show_on_workspace_switch = false
-    smart_auto_hide = true
-    start = [ "previous_track", "pause", "next_track" ]
-    thickness = 48
-
-        [bar.music.dead_zone.actions]
-        back = "media previous"
-        forward = "media next"
-        right = "panel-toggle control-center media"
-        scroll_down = "volume-down 5"
-        scroll_up = "volume-up 5"
+    start = [ "taskbar" ]
+    thickness = 42
 
 [battery.device."/org/freedesktop/UPower/devices/headset_dev_2C_BE_EE_9E_CE_FF"]
 warning_threshold = 10
@@ -84,10 +72,13 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-background_opacity = 0.4999999888241291
-icon_size = 28
+auto_hide_reveal_delay_ms = 50
+background_opacity = 0.14999999664723873
+cross_axis_padding = 6
+enabled = true
+icon_size = 32
 layer = "overlay"
-radius = 32
+main_axis_padding = 9
 reserve_space = false
 shadow = false
 show_dots = true
@@ -324,7 +315,6 @@ show_actions = false
 
 [osd]
 background_opacity = 0.4999999888241291
-border = false
 offset_x = 4
 offset_y = 4
 position = "bottom_center"
@@ -346,7 +336,6 @@ font_family = "JetBrainsMono NF"
 input_borders = false
 lang = "ru"
 niri_overview_type_to_launch_enabled = true
-panel_anchor_bar = "bar"
 password_style = "random"
 polkit_agent = true
 popup_borders = false
@@ -368,6 +357,7 @@ umbriel_overview_type_to_launch_enabled = true
     borders = false
     clipboard_placement = "attached"
     clipboard_position = "auto"
+    control_center_placement = "floating"
     floating_offset = 4
     launcher_position = "bottom_center"
     open_near_click_clipboard = true
@@ -448,7 +438,7 @@ gpu_poll_seconds = 0
 builtin = "Tokyo-Night"
 community_palette = "ADW"
 mode = "dark"
-source = "wallpaper"
+source = "builtin"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
@@ -459,13 +449,13 @@ wallpaper_scheme = "m3-tonal-spot"
 directory = "/home/xiro/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-p9e7m3_2560x1440.png"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
 
     [wallpaper.last]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-p9e7m3_2560x1440.png"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-p9e7m3_2560x1440.png"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/xiro/Pictures/Wallpapers/lain.png"
@@ -491,6 +481,12 @@ directory = "/home/xiro/Pictures/Wallpapers"
     [[wallpaper.favorite]]
     path = "/home/xiro/Pictures/Wallpapers/wallhaven-j3wy5p_2560x1440.png"
 
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-mlye38.jpg"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-tonal-spot"
+
 [weather]
 enabled = false
 
@@ -509,10 +505,12 @@ scale = 0.90000000000000013
 
 [widget.clock]
 anchor = true
-format = "{:%H:%M %d.%m}"
 
 [widget.cpu]
 display = "graph"
+
+[widget.date]
+format = "{:%a %d %m}"
 
 [widget.input_volume]
 show_label = false
@@ -565,28 +563,28 @@ hide_inactive = true
 [widget.ram]
 display = "graph"
 
+[widget.spacer_2]
+type = "spacer"
+
+[widget.spacer_3]
+length = 4
+type = "spacer"
+
 [widget.sysmon]
 show_value = true
 stat = "disk_used"
 visualization = "graph"
 
 [widget.taskbar]
-focused_output_only = true
 font_weight = 800
 group_by_workspace = true
 hide_empty_workspaces = true
 inactive_opacity = 0.5
 scale = 1.1000000000000001
 show_active_indicator = false
-show_workspace_label = false
 
 [widget.temp]
 display = "graph"
-
-[widget.text_2]
-scale = 1.05
-text = "|"
-type = "text"
 
 [widget.tray]
 capsule_fill = "surface_container"

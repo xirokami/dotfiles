@@ -25,7 +25,7 @@ default_pinned = true
 
 [[window_rule]]
 match.app_id = "^steam_app_[0-9]+$"
-hdr = "fullscreen"
+# hdr = "fullscreen"
 
 [[window_rule]]
 match.title = "^(Open File|Select|Choose a wallpaper|Open Folder|Save As|Library|Choose Where to Download|File Operation Progress|Rename|Copy Files|Move Files|Search Files)"
