@@ -1,5 +1,13 @@
 config_version = 20
 
+[accessibility]
+ui_scale = 1.1000000089406967
+
+[audio]
+enable_overdrive = true
+enable_screenshot_sounds = false
+spectrum_frame_rate = 165
+
 [bar]
 order = [ "bar_scrolling", "bar_stacking" ]
 
@@ -7,26 +15,34 @@ order = [ "bar_scrolling", "bar_stacking" ]
     background_opacity = 0.4999999888241291
     center = []
     concave_edge_corners = false
-    end = [ "tray", "spacer_2", "date", "clock" ]
+    end = [ "tray", "spacer_2", "clock" ]
     margin_ends = 8
     panel_overlap = 0
     position = "left"
+    radius = 8
     radius_bottom_left = 0
     radius_top_left = 0
     shadow = false
     start = [ "taskbar" ]
     thickness = 42
 
+        [bar.bar_scrolling.dead_zone.actions]
+        middle = "panel-toggle launcher"
+
     [bar.bar_stacking]
-    background_opacity = 0.0
-    center = []
-    end = [ "tray", "clock", "spacer_3" ]
+    background_opacity = 0.4999999888241291
+    capsule_opacity = 0.4999999888241291
+    capsule_thickness = 0.6499999891966581
+    center = [ "taskbar" ]
+    end = [ "spacer_3", "tray", "clock" ]
     margin_ends = 0
     padding = 8
     position = "bottom"
-    reserve_space = false
-    start = [ "taskbar" ]
+    start = []
     thickness = 42
+
+        [bar.bar_stacking.dead_zone.actions]
+        middle = "panel-toggle launcher"
 
 [battery.device."/org/freedesktop/UPower/devices/headset_dev_2C_BE_EE_9E_CE_FF"]
 warning_threshold = 10
@@ -39,26 +55,29 @@ enable_ddcutil = true
 
 [calendar]
 
-[control_center.calendar]
-show_week_numbers = true
+[control_center]
+show_shortcut_labels = false
 
-[[control_center.shortcuts]]
-type = "wifi"
+    [control_center.calendar]
+    show_week_numbers = true
 
-[[control_center.shortcuts]]
-type = "bluetooth"
+    [[control_center.shortcuts]]
+    type = "wifi"
 
-[[control_center.shortcuts]]
-type = "nightlight"
+    [[control_center.shortcuts]]
+    type = "bluetooth"
 
-[[control_center.shortcuts]]
-type = "power_profile"
+    [[control_center.shortcuts]]
+    type = "nightlight"
 
-[[control_center.shortcuts]]
-type = "notification"
+    [[control_center.shortcuts]]
+    type = "power_profile"
 
-[[control_center.shortcuts]]
-type = "caffeine"
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "dark_mode"
 
 [desktop_widgets]
 schema_version = 2
@@ -72,18 +91,19 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-auto_hide_reveal_delay_ms = 50
-background_opacity = 0.14999999664723873
-cross_axis_padding = 6
-enabled = true
-icon_size = 32
+auto_hide = true
+auto_hide_reveal_delay_ms = 0
+background_opacity = 0.4999999888241291
+cross_axis_padding = 4
+enabled = false
+icon_size = 34
+item_spacing = 4
 layer = "overlay"
-main_axis_padding = 9
+main_axis_padding = 6
 reserve_space = false
 shadow = false
 show_dots = true
 show_instance_count = false
-smart_auto_hide = true
 
 [hooks]
 power_profile_changed = "~/scripts/theme_change.sh"
@@ -308,6 +328,7 @@ temperature_night = 3500
 background_opacity = 0.4999999888241291
 border = false
 layer = "overlay"
+newest_on_edge = true
 offset_x = 4
 offset_y = 4
 position = "bottom_right"
@@ -322,16 +343,19 @@ position = "bottom_center"
 [plugin_settings."alexander/game-launcher"]
 browser_position = "auto"
 
+[plugin_settings."noctalia/umbriel-companion"]
+panel_placement = "floating"
+
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "~/Pictures/Wallpapers"
 
 [plugins]
-enabled = [ "h465855hgg/lyrics", "jamesfeeder/special-workspaces", "noctalia/umbriel-companion" ]
+enabled = [ "noctalia/umbriel-companion", "miixz/audio-sticker", "dragged/cider" ]
 
 [shell]
-app_icon_color = "secondary"
 avatar_path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
 button_borders = false
+card_borders = false
 font_family = "JetBrainsMono NF"
 input_borders = false
 lang = "ru"
@@ -340,6 +364,7 @@ password_style = "random"
 polkit_agent = true
 popup_borders = false
 popup_shadows = false
+settings_expand_all_groups = true
 settings_show_advanced = true
 settings_window_translucent = true
 umbriel_audio_provider_enabled = true
@@ -350,12 +375,15 @@ umbriel_overview_type_to_launch_enabled = true
     Russian = "ru"
 
     [shell.launcher]
+    app_grid = true
     category_icons_only = true
     layout = "simple"
 
+        [shell.launcher.providers.emoji]
+        prefix = ":"
+
     [shell.panel]
     borders = false
-    clipboard_placement = "attached"
     clipboard_position = "auto"
     control_center_placement = "floating"
     floating_offset = 4
@@ -365,10 +393,9 @@ umbriel_overview_type_to_launch_enabled = true
     open_near_click_launcher = true
     open_near_click_session = true
     open_near_click_wallpaper = true
-    polkit_placement = "attached"
-    polkit_position = "bottom_left"
+    polkit_position = "auto"
     transparency_mode = "glass"
-    wallpaper_position = "bottom_left"
+    wallpaper_placement = "floating"
 
     [shell.screen_corners]
     enabled = true
@@ -431,22 +458,30 @@ umbriel_overview_type_to_launch_enabled = true
     [shell.window_switcher]
     mru = true
 
-[system.monitor]
-gpu_poll_seconds = 0
-
 [theme]
 builtin = "Tokyo-Night"
-community_palette = "ADW"
+community_palette = "Sway Classic"
 mode = "dark"
-source = "builtin"
-wallpaper_scheme = "m3-tonal-spot"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "niri", "qt", "umbriel" ]
-    community_ids = [ "discord", "telegram", "neovim", "zed", "heroiclauncher", "prismlauncher", "steam" ]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "luciole", "niri", "qt", "umbriel" ]
+    community_ids = [
+        "spicetify-noctalia",
+        "discord",
+        "serein",
+        "telegram",
+        "neovim",
+        "zed",
+        "heroiclauncher",
+        "prismlauncher",
+        "steam"
+    ]
 
 [wallpaper]
 directory = "/home/xiro/Pictures/Wallpapers"
+transition = [ "diamond", "disc", "fade", "golden", "honeycomb", "melt", "pixel", "stripes", "vortex", "wipe", "zoom" ]
 
     [wallpaper.default]
     path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
@@ -470,47 +505,48 @@ directory = "/home/xiro/Pictures/Wallpapers"
     wallpaper_scheme = "m3-tonal-spot"
 
     [[wallpaper.favorite]]
-    builtin_palette = "Tokyo-Night"
-    palette_source = "builtin"
+    palette_source = "wallpaper"
     path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
     theme_mode = "dark"
-
-    [[wallpaper.favorite]]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-p9e7m3_2560x1440.png"
-
-    [[wallpaper.favorite]]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-j3wy5p_2560x1440.png"
+    wallpaper_scheme = "m3-content"
 
     [[wallpaper.favorite]]
     palette_source = "wallpaper"
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-mlye38.jpg"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-j3wy5p_2560x1440.png"
     theme_mode = "dark"
-    wallpaper_scheme = "m3-tonal-spot"
+    wallpaper_scheme = "m3-content"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-vpel8p.jpg"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-p9e7m3_2560x1440.png"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
 
 [weather]
 enabled = false
 
-[widget.active_window]
-display = "text_only"
-
 [widget.audio_visualizer]
-anchor = true
-show_wave = true
+capsule = false
+interactive = false
+mirrored = false
+scale = 0.5
 width = 437
 
 [widget.battery]
 display_mode = "graphic"
 font_weight = 600
-scale = 0.90000000000000013
+scale = 0.9000000000000001
 
 [widget.clock]
 anchor = true
-
-[widget.cpu]
-display = "graph"
-
-[widget.date]
-format = "{:%a %d %m}"
+capsule = true
+capsule_radius = 10
 
 [widget.input_volume]
 show_label = false
@@ -528,13 +564,6 @@ type = "h465855hgg/lyrics:lyrics"
 [widget.network]
 show_label = false
 vpn_status = "both"
-
-[widget.network_rx]
-display = "graph"
-label_min_width = 58
-
-[widget.network_tx]
-display = "graph"
 
 [widget.next_track]
 glyph = "media-next"
@@ -560,9 +589,6 @@ type = "custom_button"
 [widget.privacy]
 hide_inactive = true
 
-[widget.ram]
-display = "graph"
-
 [widget.spacer_2]
 type = "spacer"
 
@@ -572,19 +598,19 @@ type = "spacer"
 
 [widget.sysmon]
 show_value = true
-stat = "disk_used"
-visualization = "graph"
+stat = "gpu_usage"
 
 [widget.taskbar]
+anchor = true
+capsule = false
 font_weight = 800
 group_by_workspace = true
 hide_empty_workspaces = true
 inactive_opacity = 0.5
-scale = 1.1000000000000001
+scale = 1.1
 show_active_indicator = false
-
-[widget.temp]
-display = "graph"
+show_workspace_label = false
+workspace_group_active_border_color = "primary_container"
 
 [widget.tray]
 capsule_fill = "surface_container"
@@ -597,5 +623,7 @@ show_label = false
 type = "noctalia/wallhaven:wallhaven"
 
 [widget.workspaces]
+active_pill_size = 1.6
+capsule_padding = 8
 label_source = "name"
-style = "focus_hint"
+show_icons = false

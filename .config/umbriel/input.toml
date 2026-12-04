@@ -1,0 +1,29 @@
+
+[input]
+middle_click_paste = false
+
+[input.keyboard]
+layout = "us,ru"                    # "us,de" loads both; switch with keyboard-layout-next
+variant = ""
+options = "grp:caps_toggle"                   # XKB options, e.g. "grp:alt_shift_toggle"
+repeat_rate = 25               # 0-1000 Hz
+repeat_delay = 600             # 0-10000 ms
+
+numlock_toggle = true
+
+[input.touchpad]
+# tap = true
+natural_scroll = true
+
+[input.mouse]
+accel_profile = "flat"         # "flat", "adaptive", or "custom <step> <points...>"
+sensitivity = -0.5              # pointer speed, -1.0 to 1.0
+# scroll_wheel_step = 60         # 1-1000
+
+[input.cursor]
+theme = "Bibata-Modern-Classic"
+size = 20                      # 1-512
+hardware_cursor = true         # false forces software cursor composition
+hide_when_typing = false       # hide after a non-modifier key press
+hide_timeout_ms = 0            # 0-3600000, 0 disables hiding
+

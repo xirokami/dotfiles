@@ -125,8 +125,6 @@ binds {
 
   // ─── Screenshots ───
   Mod+SHIFT+S                         { screenshot; }
-  Alt+0                               { spawn-sh "~/scripts/gsr.sh savea"; }
-  Alt+9                               { spawn-sh "~/scripts/gsr.sh saveb"; }
 
   // ─── Emergency Escape Key ───
   Mod+ESCAPE                          allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }

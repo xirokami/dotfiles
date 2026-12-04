@@ -74,6 +74,9 @@ abbr w warp-cli
 abbr wc warp-cli connect
 abbr wd warp-cli disconnect
 abbr ws warp-cli status
+abbr wm warp-cli mode
+abbr wmp warp-cli mode proxy
+abbr wmw warp-cli mode warp
 
 # Fix emoji and others rendering
 set -g fish_emoji_width 2

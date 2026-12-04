@@ -1,24 +1,27 @@
 {
   "Applications": [
-    "/usr/share/applications/zen.desktop",
-    "/usr/share/applications/steam.desktop",
-    "/var/lib/flatpak/exports/share/applications/org.vinegarhq.Sober.desktop",
-    "/usr/share/applications/org.telegram.desktop.desktop",
-    "/usr/share/applications/org.prismlauncher.PrismLauncher.desktop",
-    "/home/xiro/.local/share/applications/Risk of Rain 2.desktop",
-    "/usr/share/applications/r2modman.desktop",
-    "/home/xiro/.local/share/applications/io.github.eugeniosegala.mako.desktop",
     "/usr/share/applications/vesktop.desktop",
-    "/usr/share/applications/dev.zed.Zed.desktop",
-    "/usr/share/applications/cachyos-hello.desktop",
-    "/home/xiro/.local/share/applications/DELTARUNE.desktop",
     "/usr/share/applications/helium.desktop",
-    "/usr/share/applications/signalrgb.desktop",
+    "/var/lib/flatpak/exports/share/applications/org.vinegarhq.Sober.desktop",
+    "/home/xiro/.local/share/applications/Far Far West.desktop",
+    "/usr/share/applications/spotify.desktop",
+    "/usr/share/applications/steam.desktop",
+    "/usr/share/applications/cz.viceverse.serein.desktop",
+    "/usr/share/applications/zen.desktop",
+    "/usr/share/applications/kitty.desktop",
+    "/usr/share/applications/dev.noctalia.luciole.desktop",
+    "/usr/share/applications/r2modman.desktop",
+    "/usr/share/applications/org.telegram.desktop.desktop",
     "/home/xiro/.local/share/applications/Dota 2.desktop",
-    "/home/xiro/.local/share/applications/Deadlock.desktop",
-    "/usr/share/applications/vicinae.desktop",
-    "/usr/share/applications/tg-ws-proxy.desktop",
-    "/usr/share/applications/qv4l2.desktop",
-    "/usr/share/applications/io.github.benjamimgois.goverlay.desktop"
+    "/home/xiro/.local/share/applications/Roblox.desktop",
+    "/usr/share/applications/onlinefix-linux-launcher.desktop",
+    "/usr/share/applications/org.prismlauncher.PrismLauncher.desktop",
+    "/usr/share/applications/dev.zed.Zed.desktop",
+    "/usr/share/applications/org.qbittorrent.qBittorrent.desktop",
+    "/usr/share/applications/mpv.desktop",
+    "/home/xiro/.local/share/applications/Deadlock.desktop"
+  ],
+  "Emoji": [
+    "emoji-👏"
   ]
 }

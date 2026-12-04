@@ -1,0 +1,12 @@
+
+
+[output.DP-3]
+mode = "2560x1440@165"
+position = [0, 0]
+scale = 1
+# vrr = "fullscreen"
+# hdr = "fullscreen"
+bit_depth = 10
+tearing = true
+# sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
+

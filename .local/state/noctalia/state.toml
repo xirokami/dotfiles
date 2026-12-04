@@ -14,7 +14,7 @@ color_numbering = "0.96,0.2,0.28,1"
 color_rectangle = "0.96,0.2,0.28,1"
 color_text = "0.96,0.2,0.28,1"
 fill = "off"
-tool = "move"
+tool = "text"
 toolbar_positions = "{\"DP-3\":{\"x\":802.0,\"y\":17.5}}"
 width_arrow = "6"
 width_blur = "32"
@@ -33,9 +33,9 @@ width_text = "24"
 calendar_credentials_v1 = true
 
 [theme_templates]
-applied_builtin_ids = "btop gtk3 gtk4 hyprland kcolorscheme kitty niri qt umbriel"
-applied_community_ids = "discord heroiclauncher neovim prismlauncher steam telegram zed"
+applied_builtin_ids = "btop gtk3 gtk4 hyprland kcolorscheme kitty luciole niri qt umbriel"
+applied_community_ids = "discord heroiclauncher neovim prismlauncher serein spicetify-noctalia steam telegram zed"
 
 [wallpaper_panel]
 flatten = false
-sort = "date_asc"
+sort = "random"

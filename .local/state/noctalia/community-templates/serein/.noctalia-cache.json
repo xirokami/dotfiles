@@ -1,5 +1,8 @@
 {
   "files": {
+    "README.md": "1d7302e97d400a82fab85e810cd1941e",
+    "colors.json": "9620d731f4f8dc49b09aaafeb567f9a3",
+    "reload.sh": "320d3dc13af0d70b37f0be9b91fa4fbe",
     "template.toml": "e04afec74639147d7cb9a54db686afbd"
   },
   "version": 1

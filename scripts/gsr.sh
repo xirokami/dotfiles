@@ -5,7 +5,7 @@
 # ============================================
 
 # Настройки
-VIDEO_DIR="$HOME/Videos/"            # Директория для сохранения
+VIDEO_DIR="/mnt/sdb/Videos/"            # Директория для сохранения
 BUFFER_SEC=300                       # Длительность буфера (сек)
 FPS=60                               # Частота кадров
 QUALITY="high"                       # quality, balanced, performance

@@ -1,14 +1,23 @@
 [keybinds]
 "Mod+T" = "spawn kitty"
-"Mod+E" = "spawn nautilus"
+"Mod+E" = "spawn luciole"
 "Mod+B" = "spawn zen-browser"
 
+# scripts
+"Mod+M" = "spawn bash ~/scripts/layout.sh"
+"Alt+0" = "spawn bash ~/scripts/gsr.sh savea"
+"Alt+9" = "spawn bash ~/scripts/gsr.sh saveb"
+# noctalia
+
+"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+Shift+S" = "spawn noctalia msg screenshot-region"
+"Mod+Shift+Q" = "spawn noctalia msg panel-toggle session"
+"Alt+Tab"= "spawn noctalia msg window-switcher"
 
 "Mod+D" = "window-toggle-maximize"
 "Mod+F" = "window-toggle-fullscreen"
 "Mod+A" = "window-toggle-floating"
-"Mod+S" = "window-cycle-primary-extent"
-"Mod+Alt+S" = "window-cycle-primary-extent-back"
 "Mod+Q" = "window-close"
 
 # "Mod+Shift+Space" = "window-move-to-scratchpad"
@@ -45,26 +54,3 @@
 "Mod+Shift+8" = "window-move-to-workspace 8"
 "Mod+Shift+9" = "window-move-to-workspace 9"
 
-
-"Mod+Left" = "window-focus-left"
-"Mod+Right" = "window-focus-right"
-"Mod+Comma" = "workspace-previous"
-"Mod+Up" = "workspace-previous"
-"Mod+Period" = "workspace-next"
-"Mod+Down" = "workspace-next"
-"Mod+C" = "window-center"
-
-"Mod+Shift+Left" = "column-move-left"
-"Mod+Shift+Right" = "column-move-right"
-
-# scripts
-"Mod+M" = "spawn bash ~/scripts/layout.sh"
-"Alt+0" = "spawn bash ~/scripts/gsr.sh savea"
-"Alt+9" = "spawn bash ~/scripts/gsr.sh saveb"
-# noctalia
-
-"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
-"Mod+Shift+S" = "spawn noctalia msg screenshot-region"
-"Mod+Shift+Q" = "spawn noctalia msg panel-toggle session"
-"Alt+Tab"= "spawn noctalia msg window-switcher"
