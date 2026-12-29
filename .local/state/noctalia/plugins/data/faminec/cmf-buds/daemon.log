@@ -1,0 +1,341 @@
+2026-12-05 02:57:27 Daemon started (pid 95742, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-05 02:57:27 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-05 02:57:27 Local action engine active
+2026-12-05 02:57:27 Watcher: no headphone sink yet
+2026-12-05 02:59:21 Watcher: watching bluez_output.2C_BE_EE_9E_CE_FF.1 (id 879)
+2026-12-05 02:59:26 No volume reference: resetting the reference
+2026-12-05 02:59:43 RFCOMM connected on channel 15 (activated=True)
+2026-12-05 02:59:43 Link ready
+2026-12-05 03:02:08 The volume_up gesture matches no rule (modifiers: none)
+2026-12-05 03:02:11 The volume_down gesture matches no rule (modifiers: none)
+2026-12-05 03:04:14 RFCOMM disconnected
+2026-12-05 03:04:14 query 0xC050: the RFCOMM link is not connected
+2026-12-05 03:04:14 The knob_press gesture matches no rule (modifiers: none)
+2026-12-05 03:04:14 Knob: press detected (Pause)
+2026-12-05 03:04:25 Connecting Bluetooth to 2C:BE:EE:9E:CE:FF
+2026-12-05 03:04:37 Bluetooth connect failed: Failed to connect: org.bluez.Error.NotReady br-connection-adapter-not-powered
+2026-12-05 03:04:37 Connecting Bluetooth to 2C:BE:EE:9E:CE:FF
+2026-12-05 03:04:45 RFCOMM connected on channel 15 (activated=True)
+2026-12-05 03:04:45 Link ready
+2026-12-05 03:04:46 Watcher: the sink changed id to 1313
+2026-12-05 03:23:29 RFCOMM disconnected
+2026-12-05 03:23:29 query 0xC044: RFCOMM link lost
+2026-12-05 03:23:29 Knob: press detected (Pause)
+2026-12-05 16:35:19 Daemon started (pid 1836, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-05 16:35:19 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-05 16:35:19 Local action engine active
+2026-12-05 16:35:19 Watcher: no headphone sink yet
+2026-12-06 01:10:34 Daemon stopped
+2026-12-06 16:43:58 Daemon started (pid 2192, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-06 16:43:58 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-06 16:43:58 Local action engine active
+2026-12-06 16:43:58 Watcher: no headphone sink yet
+2026-12-07 01:48:44 No paired Nothing/CMF device
+2026-12-07 03:59:55 No paired Nothing/CMF device
+2026-12-07 03:59:55 No clients; shutting down the daemon
+2026-12-07 03:59:55 Daemon stopped
+2026-12-07 04:00:01 Daemon started (pid 209726, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-07 04:00:01 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-07 04:00:01 Local action engine active
+2026-12-07 04:00:01 Watcher: no headphone sink yet
+2026-12-07 04:00:17 Daemon stopped
+2026-12-07 16:20:44 Daemon started (pid 2939, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-07 16:20:44 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-07 16:20:44 Local action engine active
+2026-12-07 16:20:44 Watcher: no headphone sink yet
+2026-12-07 23:52:16 No paired Nothing/CMF device
+2026-12-07 23:52:16 No clients; shutting down the daemon
+2026-12-07 23:52:17 Daemon stopped
+2026-12-07 23:52:23 Daemon started (pid 153605, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-07 23:52:23 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-07 23:52:23 Local action engine active
+2026-12-07 23:52:23 Watcher: no headphone sink yet
+2026-12-08 00:03:24 Daemon stopped
+2026-12-08 09:52:12 Daemon started (pid 3026, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-08 09:52:12 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-08 09:52:12 Local action engine active
+2026-12-08 09:52:12 Watcher: no headphone sink yet
+2026-12-08 11:08:47 Daemon stopped
+2026-12-08 17:40:48 Daemon started (pid 6763, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-08 17:40:48 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-08 17:40:48 Local action engine active
+2026-12-08 17:40:48 Watcher: no headphone sink yet
+2026-12-08 21:03:29 Daemon stopped
+2026-12-08 21:04:43 Daemon started (pid 78778, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-08 21:04:43 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-08 21:04:43 Local action engine active
+2026-12-08 21:04:43 Watcher: no headphone sink yet
+2026-12-08 21:20:45 Daemon stopped
+2026-12-09 00:12:22 Daemon started (pid 1875, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-09 00:12:22 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-09 00:12:22 Local action engine active
+2026-12-09 00:12:22 Watcher: no headphone sink yet
+2026-12-09 00:23:54 Daemon stopped
+2026-12-09 16:20:18 Daemon started (pid 3497, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-09 16:20:18 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-09 16:20:18 Local action engine active
+2026-12-09 16:20:18 Watcher: no headphone sink yet
+2026-12-09 17:30:14 Daemon stopped
+2026-12-09 23:34:30 Daemon started (pid 1815, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-09 23:34:30 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-09 23:34:30 Local action engine active
+2026-12-09 23:34:30 Watcher: no headphone sink yet
+2026-12-10 03:51:15 Daemon stopped
+2026-12-10 17:38:42 Daemon started (pid 1851, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-10 17:38:42 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-10 17:38:42 Local action engine active
+2026-12-10 17:38:42 Watcher: no headphone sink yet
+2026-12-10 17:40:37 Daemon stopped
+2026-12-10 17:41:33 Daemon started (pid 1957, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-10 17:41:33 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-10 17:41:33 Local action engine active
+2026-12-10 17:41:33 Watcher: no headphone sink yet
+2026-12-10 17:45:14 Daemon stopped
+2026-12-10 17:45:14 Daemon started (pid 6683, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-10 17:45:14 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-10 17:45:14 Local action engine active
+2026-12-10 17:45:14 Watcher: no headphone sink yet
+2026-12-10 17:48:52 Daemon stopped
+2026-12-10 17:48:59 Daemon started (pid 18257, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-10 17:48:59 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-10 17:48:59 Local action engine active
+2026-12-10 17:48:59 Watcher: no headphone sink yet
+2026-12-11 03:55:00 Daemon stopped
+2026-12-11 17:35:01 Daemon started (pid 1871, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-11 17:35:01 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-11 17:35:01 Local action engine active
+2026-12-11 17:35:01 Watcher: no headphone sink yet
+2026-12-12 04:13:06 Daemon stopped
+2026-12-12 18:11:27 Daemon started (pid 4631, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-12 18:11:27 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-12 18:11:27 Local action engine active
+2026-12-12 18:11:27 Watcher: no headphone sink yet
+2026-12-12 19:22:23 Daemon stopped
+2026-12-12 19:23:08 Daemon started (pid 1721, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-12 19:23:08 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-12 19:23:08 Local action engine active
+2026-12-12 19:23:08 Watcher: no headphone sink yet
+2026-12-12 22:07:52 Daemon stopped
+2026-12-12 22:08:50 Daemon started (pid 1733, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-12 22:08:50 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-12 22:08:50 Local action engine active
+2026-12-12 22:08:50 Watcher: no headphone sink yet
+2026-12-13 04:33:54 Daemon stopped
+2026-12-13 17:58:47 Daemon started (pid 2537, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-13 17:58:47 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-13 17:58:47 Local action engine active
+2026-12-13 17:58:47 Watcher: no headphone sink yet
+2026-12-13 21:01:56 Daemon stopped
+2026-12-13 21:28:20 Daemon started (pid 2361, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-13 21:28:20 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-13 21:28:20 Local action engine active
+2026-12-13 21:28:20 Watcher: no headphone sink yet
+2026-12-14 04:40:31 Daemon stopped
+2026-12-14 11:56:46 Daemon started (pid 2020, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-14 11:56:46 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-14 11:56:46 Local action engine active
+2026-12-14 11:56:46 Watcher: no headphone sink yet
+2026-12-14 19:19:24 Daemon stopped
+2026-12-14 20:32:44 Daemon started (pid 1976, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-14 20:32:44 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-14 20:32:44 Local action engine active
+2026-12-14 20:32:44 Watcher: no headphone sink yet
+2026-12-14 20:34:25 Daemon stopped
+2026-12-14 20:34:35 Daemon started (pid 5809, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-14 20:34:35 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-14 20:34:35 Local action engine active
+2026-12-14 20:34:35 Watcher: no headphone sink yet
+2026-12-15 00:22:53 Daemon stopped
+2026-12-15 06:21:57 Daemon started (pid 2000, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-15 06:21:57 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-15 06:21:57 Local action engine active
+2026-12-15 06:21:57 Watcher: no headphone sink yet
+2026-12-15 06:23:03 Daemon stopped
+2026-12-15 06:33:15 Daemon started (pid 1851, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-15 06:33:15 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-15 06:33:15 Local action engine active
+2026-12-15 06:33:15 Watcher: no headphone sink yet
+2026-12-15 07:50:22 Daemon stopped
+2026-12-15 13:24:03 Daemon started (pid 3190, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-15 13:24:03 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-15 13:24:03 Local action engine active
+2026-12-15 13:24:03 Watcher: no headphone sink yet
+2026-12-15 14:01:04 Daemon stopped
+2026-12-15 23:25:41 Daemon started (pid 21178, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-15 23:25:41 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-15 23:25:41 Local action engine active
+2026-12-15 23:25:41 Watcher: no headphone sink yet
+2026-12-16 03:27:56 Daemon stopped
+2026-12-16 03:28:11 Daemon started (pid 113919, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-16 03:28:11 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-16 03:28:11 Local action engine active
+2026-12-16 03:28:11 Watcher: no headphone sink yet
+2026-12-16 03:31:49 Daemon stopped
+2026-12-16 03:31:56 Daemon started (pid 119053, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-16 03:31:56 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-16 03:31:56 Local action engine active
+2026-12-16 03:31:56 Watcher: no headphone sink yet
+2026-12-16 05:07:00 Daemon stopped
+2026-12-16 19:25:11 Daemon started (pid 1939, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-16 19:25:11 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-16 19:25:11 Local action engine active
+2026-12-16 19:25:11 Watcher: no headphone sink yet
+2026-12-17 06:30:10 Daemon stopped
+2026-12-17 17:36:49 Daemon started (pid 2953, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-17 17:36:49 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-17 17:36:49 Local action engine active
+2026-12-17 17:36:49 Watcher: no headphone sink yet
+2026-12-17 18:58:31 The knob_press gesture matches no rule (modifiers: none)
+2026-12-17 18:58:31 Knob: press detected (Pause)
+2026-12-18 05:45:02 Daemon stopped
+2026-12-18 17:21:45 Daemon started (pid 1783, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-18 17:21:45 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-18 17:21:45 Local action engine active
+2026-12-18 17:21:45 Watcher: no headphone sink yet
+2026-12-18 23:18:24 Daemon stopped
+2026-12-18 23:18:36 Daemon started (pid 129780, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-18 23:18:36 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-18 23:18:36 Local action engine active
+2026-12-18 23:18:36 Watcher: no headphone sink yet
+2026-12-19 03:53:54 Daemon stopped
+2026-12-19 03:54:43 Daemon started (pid 1767, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-19 03:54:43 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-19 03:54:43 Local action engine active
+2026-12-19 03:54:43 Watcher: no headphone sink yet
+2026-12-19 04:03:13 Daemon stopped
+2026-12-19 13:18:40 Daemon started (pid 8616, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-19 13:18:40 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-19 13:18:40 Local action engine active
+2026-12-19 13:18:40 Watcher: no headphone sink yet
+2026-12-19 15:41:16 Daemon stopped
+2026-12-19 20:36:10 Daemon started (pid 1731, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-19 20:36:10 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-19 20:36:10 Local action engine active
+2026-12-19 20:36:10 Watcher: no headphone sink yet
+2026-12-19 20:52:21 Daemon stopped
+2026-12-19 20:52:35 Daemon started (pid 21678, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-19 20:52:35 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-19 20:52:35 Local action engine active
+2026-12-19 20:52:35 Watcher: no headphone sink yet
+2026-12-19 21:09:20 Daemon stopped
+2026-12-19 21:09:43 Daemon started (pid 31435, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-19 21:09:43 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-19 21:09:43 Local action engine active
+2026-12-19 21:09:43 Watcher: no headphone sink yet
+2026-12-19 22:05:31 Daemon stopped
+2026-12-19 22:05:38 Daemon started (pid 49243, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-19 22:05:38 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-19 22:05:38 Local action engine active
+2026-12-19 22:05:38 Watcher: no headphone sink yet
+2026-12-20 05:38:27 Daemon stopped
+2026-12-20 15:37:53 Daemon started (pid 1985, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-20 15:37:53 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-20 15:37:53 Local action engine active
+2026-12-20 15:37:53 Watcher: no headphone sink yet
+2026-12-21 03:31:18 Daemon stopped
+2026-12-21 18:10:24 Daemon started (pid 4107, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-21 18:10:24 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-21 18:10:24 Local action engine active
+2026-12-21 18:10:24 Watcher: no headphone sink yet
+2026-12-21 20:23:15 Daemon stopped
+2026-12-21 20:23:32 Daemon started (pid 36915, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-21 20:23:32 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-21 20:23:32 Local action engine active
+2026-12-21 20:23:32 Watcher: no headphone sink yet
+2026-12-21 20:33:30 Daemon stopped
+2026-12-21 20:33:38 Daemon started (pid 44263, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-21 20:33:38 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-21 20:33:38 Local action engine active
+2026-12-21 20:33:38 Watcher: no headphone sink yet
+2026-12-22 06:46:50 Daemon stopped
+2026-12-22 18:40:35 Daemon started (pid 1873, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-22 18:40:35 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-22 18:40:35 Local action engine active
+2026-12-22 18:40:35 Watcher: no headphone sink yet
+2026-12-23 03:20:06 Daemon stopped
+2026-12-23 03:22:57 Daemon started (pid 3880, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-23 03:22:57 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-23 03:22:57 Local action engine active
+2026-12-23 03:22:57 Watcher: no headphone sink yet
+2026-12-23 03:23:21 Daemon stopped
+2026-12-23 03:23:46 Daemon started (pid 6066, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-23 03:23:46 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-23 03:23:46 Local action engine active
+2026-12-23 03:23:46 Watcher: no headphone sink yet
+2026-12-23 03:47:11 Daemon stopped
+2026-12-23 03:48:36 Daemon started (pid 40016, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-23 03:48:36 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-23 03:48:36 Local action engine active
+2026-12-23 03:48:36 Watcher: no headphone sink yet
+2026-12-23 06:35:29 Daemon stopped
+2026-12-23 18:37:45 Daemon started (pid 7163, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-23 18:37:45 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-23 18:37:45 Local action engine active
+2026-12-23 18:37:45 Watcher: no headphone sink yet
+2026-12-24 06:40:20 Daemon stopped
+2026-12-24 19:09:31 Daemon started (pid 2126, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-24 19:09:31 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-24 19:09:31 Local action engine active
+2026-12-24 19:09:31 Watcher: no headphone sink yet
+2026-12-25 07:01:54 Daemon stopped
+2026-12-25 19:04:11 Daemon started (pid 1874, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-25 19:04:11 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-25 19:04:11 Local action engine active
+2026-12-25 19:04:11 Watcher: no headphone sink yet
+2026-12-26 01:47:12 Daemon stopped
+2026-12-26 01:47:21 Daemon started (pid 163023, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-26 01:47:21 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-26 01:47:21 Local action engine active
+2026-12-26 01:47:21 Watcher: no headphone sink yet
+2026-12-26 03:04:05 Daemon stopped
+2026-12-26 03:04:05 Daemon started (pid 211209, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-26 03:04:05 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-26 03:04:05 Local action engine active
+2026-12-26 03:04:05 Watcher: no headphone sink yet
+2026-12-26 19:37:23 Daemon started (pid 2042, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-26 19:37:23 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-26 19:37:23 Local action engine active
+2026-12-26 19:37:23 Watcher: no headphone sink yet
+2026-12-27 00:59:06 Daemon stopped
+2026-12-27 00:59:06 Daemon started (pid 228130, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-27 00:59:06 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-27 00:59:06 Local action engine active
+2026-12-27 00:59:06 Watcher: no headphone sink yet
+2026-12-27 19:44:01 Daemon started (pid 3604, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-27 19:44:01 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-27 19:44:01 Local action engine active
+2026-12-27 19:44:01 Watcher: no headphone sink yet
+2026-12-28 06:23:55 Daemon stopped
+2026-12-28 14:30:23 Daemon started (pid 1955, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-28 14:30:23 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-28 14:30:23 Local action engine active
+2026-12-28 14:30:23 Watcher: no headphone sink yet
+2026-12-28 16:12:05 Daemon stopped
+2026-12-28 16:12:05 Daemon started (pid 70089, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-28 16:12:05 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-28 16:12:05 Local action engine active
+2026-12-28 16:12:05 Watcher: no headphone sink yet
+2026-12-28 17:05:51 Daemon started (pid 109032, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-28 17:05:51 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-28 17:05:51 Local action engine active
+2026-12-28 17:05:51 Watcher: no headphone sink yet
+2026-12-29 02:43:40 Daemon stopped
+2026-12-29 12:15:05 Daemon started (pid 2083, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-29 12:15:05 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-29 12:15:05 Local action engine active
+2026-12-29 12:15:05 Watcher: no headphone sink yet
+2026-12-29 14:55:51 Daemon stopped
+2026-12-29 22:20:12 Daemon started (pid 1829, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-29 22:20:12 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-29 22:20:12 Local action engine active
+2026-12-29 22:20:12 Watcher: no headphone sink yet
+2026-12-29 23:21:32 Daemon stopped
+2026-12-29 23:21:32 Daemon started (pid 29270, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-29 23:21:32 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-29 23:21:32 Local action engine active
+2026-12-29 23:21:32 Watcher: no headphone sink yet
+2026-12-29 23:23:27 Daemon stopped
+2026-12-29 23:24:00 Daemon started (pid 32172, socket /home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/daemon.sock)
+2026-12-29 23:24:00 Could not read the rules: [Errno 2] No such file or directory: '/home/xiro/.local/state/noctalia/plugins/data/faminec/cmf-buds/local_actions.json'
+2026-12-29 23:24:00 Local action engine active
+2026-12-29 23:24:00 Watcher: no headphone sink yet

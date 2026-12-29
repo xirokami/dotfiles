@@ -22,6 +22,10 @@ alias q exit
 alias zed 'zeditor ./'
 alias cd z
 
+alias rn 'kill noctalia && noctalia -d'
+alias shader 'noctalia msg panel-toggle barrulus/umbriel-shaders:shaders'
+alias cmf 'noctalia msg panel-toggle faminec/cmf-buds:panel'
+
 alias cpwd "pwd | wl-copy"
 alias ls lsd
 alias l "ls -l"

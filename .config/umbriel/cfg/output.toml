@@ -1,0 +1,10 @@
+[output.DP-3]
+mode = "2560x1440@165"
+position = [0, 0]
+scale = 1
+# vrr = "fullscreen"
+hdr = "on"
+sdr_white = 203
+bit_depth = 10
+tearing = true
+sdr_transfer = "srgb"

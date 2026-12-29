@@ -1,0 +1,37 @@
+{
+  "apps": {},
+  "imports": {},
+  "previous": {
+    "apps": {},
+    "slots": {
+      "effects.border": {
+        "deps": [
+          "window/diya-glow-overlay"
+        ],
+        "files": [
+          "LICENSES/Barrulus-MIT.txt",
+          "border/diya-lights/README.md",
+          "border/diya-lights/effect.toml",
+          "border/diya-lights/shader.glsl",
+          "window/diya-glow-overlay/README.md",
+          "window/diya-glow-overlay/effect.toml",
+          "window/diya-glow-overlay/shader.glsl"
+        ],
+        "id": "border/diya-lights",
+        "include": [
+          "/home/xiro/.config/umbriel/noctalia-shaders/f90bedc2accae4349425e15a5306454eef661f64/border/diya-lights/effect.toml"
+        ],
+        "name": "Diya Lights",
+        "preset": "diwali.diya-lights",
+        "revision": "f90bedc2accae4349425e15a5306454eef661f64",
+        "settings": {
+          "effects.border": "diwali.diya-lights"
+        }
+      }
+    },
+    "timing": {}
+  },
+  "slots": {},
+  "timing": {},
+  "version": 1
+}

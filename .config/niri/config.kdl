@@ -13,3 +13,8 @@ include "./themes/transparent.kdl"
 //noctalia
 
 include "noctalia.kdl"
+
+layer-rule {
+    match namespace="^wallpaper-overview$"
+    place-within-backdrop true
+}

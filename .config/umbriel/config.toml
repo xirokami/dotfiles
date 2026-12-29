@@ -1,12 +1,20 @@
 # https://docs.noctalia.dev/umbriel/
 [include]
-files = ['./animations.toml', './apperance.toml', './input.toml', './keybinds.toml', './layout.toml', './output.toml', './rules.toml']
+files = [
+'./cfg/animations.toml',
+'./cfg/apperance.toml',
+'./cfg/input.toml',
+'./cfg/keybinds.toml',
+'./cfg/layout.toml',
+'./cfg/output.toml',
+'./cfg/rules.toml']
 
 [include.optional]
-files = ["noctalia.toml"]
+files = ["noctalia-shaders.toml", "noctalia.toml"]
 
 [general]
-autostart = ["noctalia", "~/scripts/gsr.sh start"]
+autostart = ["noctalia", "~/scripts/gsr.sh start", "~/scripts/layout.sh scrolling", "~/scripts/sync-frame-noctlaia.sh"]
+
 [events]
 lid_close = "umbriel msg output-disable:eDP-1"
 lid_open = "umbriel msg output-enable:eDP-1"
@@ -19,15 +27,9 @@ disable_dynamic_confirmation = true
 backdrop = "#000000FF"
 
 [layout]
-gap = 8
-extent_presets = [0.333, 0.5, 0.667]
+gap = 4
+# extent_presets = [0.333, 0.5, 0.667]
 
 [layout.scrolling]
 default_extent_fraction = 0.5
 
-# Shade over a window while a modal dialog is attached to it.
-# [animation.dialogs]
-# dim = 0.3
-# [animation.windows_move]
-# enabled = true
-# # effect = "move"

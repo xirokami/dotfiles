@@ -1,0 +1,15 @@
+[keybinds]
+"Mod+Alt+Right"   = "window-set-region right"
+"Mod+Alt+Left"    = "window-set-region left"
+"Mod+Alt+Up"      = "window-set-region top"
+"Mod+Alt+Down"    = "window-set-region bottom"
+
+"Mod+Left"        = "window-focus-left"
+"Mod+Right"       = "window-focus-right"
+"Mod+Up"          = "workspace-previous"
+"Mod+Down"        = "workspace-next"
+
+"Mod+Shift+Right" = "window-move-right"
+"Mod+Shift+Left"  = "window-move-left"
+"Mod+Shift+Up"    = "window-move-up"
+"Mod+Shift+Down"  = "window-move-down"

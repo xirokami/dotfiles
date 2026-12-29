@@ -1,0 +1,25 @@
+[appearance]
+drag_opacity = 1
+
+[appearance.blur]
+passes = 3                     # 0-8
+radius = 3                     # 0-100
+noise = 0.02                   # 0.0-1.0
+brightness = 1.05               # 0.0-2.0
+contrast = 1                 # 0.0-2.0
+saturation = 1.3               # 0.0-2.0
+
+[appearance.shadow]
+enabled = false
+softness = 40
+
+
+# [appearance.title_bar]
+# mode = "on" # Follow client decoration preferences.
+# Use "negotiated" to hide bars on Wayland windows that do not negotiate decorations.
+# Use "forced" to always show bars, or "off" to hide them. Window rules can override this.
+# height = 28
+# font = "sans 10"
+# button_position = "right" # or "left"
+# buttons = ["minimize", "maximize", "close"] # From the title outward; leave one out to hide it.
+# button_corner_radius = -1 # Follow the window's corner_radius; 0 makes square buttons.

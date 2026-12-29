@@ -1,5 +1,0 @@
-[layout]
-mode = "stacking"
-
-[include]
-files = ["./keybinds_stacking.toml"]

@@ -1,0 +1,15 @@
+[layout]
+mode = "scrolling"
+
+[include]
+files = ["./keybinds_scrolling.toml"]
+
+[layout.stacking.drop_zone_actions]
+left = "region"
+right = "region"
+top = "maximize"
+bottom = "region"
+top_left = "region"
+top_right = "region"
+bottom_left = "region"
+bottom_right = "region"

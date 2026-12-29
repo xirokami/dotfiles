@@ -1,6 +1,12 @@
 {
   "files": {
-    "template.toml": "9e50ba7d55961909c5009b75d1d6cff1"
+    "README.md": "fbc01f33bd19c9fa1c81d4c9293324ac",
+    "apply.sh": "5a7b2e1e64cd6fc54768afb408a264ee",
+    "retch.toml": "0b3023eab8183df179262effed584d6e",
+    "screenshot-dark.png": "465b942f7ec95b3f8b292ce2ae69fae7",
+    "screenshot-light.png": "89e5ca58f7c3a815295da4ea3a3daf7b",
+    "template.toml": "9e50ba7d55961909c5009b75d1d6cff1",
+    "undo.sh": "fd41b019fd58fedbd158cba2a74f00ac"
   },
   "version": 1
 }

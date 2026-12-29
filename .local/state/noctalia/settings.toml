@@ -13,36 +13,63 @@ order = [ "bar_scrolling", "bar_stacking" ]
 
     [bar.bar_scrolling]
     background_opacity = 0.4999999888241291
-    center = []
+    capsule = true
+    center = [ "bar_2" ]
     concave_edge_corners = false
-    end = [ "tray", "spacer_2", "clock" ]
-    margin_ends = 8
+    end = [ "group:g1", "spacer_2", "tray", "spacer_3", "clock" ]
+    margin_edge = 4
+    margin_ends = 4
     panel_overlap = 0
     position = "left"
-    radius = 8
-    radius_bottom_left = 0
-    radius_top_left = 0
     shadow = false
     start = [ "taskbar" ]
     thickness = 42
 
         [bar.bar_scrolling.dead_zone.actions]
         middle = "panel-toggle launcher"
+        scroll_down = "exec umbriel msg window-focus-right"
+        scroll_up = "exec umbriel msg window-focus-left"
+
+        [[bar.bar_scrolling.capsule_group]]
+        accordion = true
+        accordion_direction = "start"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "privacy", "mpvpaper", "shaders-bar", "widget_3", "widget" ]
+        opacity = 0.0
+        padding = 8.0
 
     [bar.bar_stacking]
     background_opacity = 0.4999999888241291
+    capsule = true
     capsule_opacity = 0.4999999888241291
     capsule_thickness = 0.6499999891966581
     center = [ "taskbar" ]
-    end = [ "spacer_3", "tray", "clock" ]
-    margin_ends = 0
-    padding = 8
+    concave_edge_corners = false
+    end = [ "group:g1", "spacer_2", "tray", "spacer_3", "clock" ]
+    margin_edge = 4
+    margin_ends = 4
+    padding = 6
     position = "bottom"
     start = []
     thickness = 42
+    widget_spacing = 3
 
         [bar.bar_stacking.dead_zone.actions]
         middle = "panel-toggle launcher"
+
+        [[bar.bar_stacking.capsule_group]]
+        accordion = true
+        accordion_direction = "start"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "privacy", "mpvpaper_2", "shaders_bar_2", "widget_2" ]
+        opacity = 0.0
+        padding = 6.0
 
 [battery.device."/org/freedesktop/UPower/devices/headset_dev_2C_BE_EE_9E_CE_FF"]
 warning_threshold = 10
@@ -74,7 +101,7 @@ show_shortcut_labels = false
     type = "power_profile"
 
     [[control_center.shortcuts]]
-    type = "notification"
+    type = "barrulus/umbriel-shaders:open"
 
     [[control_center.shortcuts]]
     type = "dark_mode"
@@ -153,6 +180,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -181,6 +209,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -189,11 +218,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 640.0
-    cy = 538.0
+    cx = 635.0007934570312
+    cy = 1067.0341796875
     output = "WL-1"
-    placement_height = 720.0
-    placement_width = 1280.0
+    placement_height = 1428.0
+    placement_width = 1270.0
     rotation = 0.0
     type = "login_box"
 
@@ -209,6 +238,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -237,6 +267,7 @@ widget_order = [
         show_keyboard_layout = false
         show_login_button = false
         show_media = false
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = false
         show_unlock_hint = true
@@ -245,11 +276,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@winit"]
     box_height = 196.0
     box_width = 720.0
-    cx = 470.0
+    cx = 943.0151977539062
     cy = 903.0
     output = "winit"
-    placement_height = 0.0
-    placement_width = 0.0
+    placement_height = 1428.0
+    placement_width = 2502.0
     rotation = 0.0
     type = "login_box"
 
@@ -265,6 +296,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -349,20 +381,20 @@ panel_placement = "floating"
 [plugin_settings."noctalia/wallhaven"]
 download_dir = "~/Pictures/Wallpapers"
 
+[plugin_settings."noctalia/wallpaper_depth"]
+auto_generate = false
+
 [plugins]
-enabled = [ "noctalia/umbriel-companion", "miixz/audio-sticker", "dragged/cider" ]
+enabled = [ "noctalia/lyrics", "barrulus/umbriel-shaders", "faminec/cmf-buds", "vn1k/cursor" ]
 
 [shell]
 avatar_path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
-button_borders = false
-card_borders = false
-font_family = "JetBrainsMono NF"
-input_borders = false
+circular_avatar = false
+font_family = "JetBrainsMono NFP"
 lang = "ru"
 niri_overview_type_to_launch_enabled = true
 password_style = "random"
 polkit_agent = true
-popup_borders = false
 popup_shadows = false
 settings_expand_all_groups = true
 settings_show_advanced = true
@@ -404,6 +436,7 @@ umbriel_overview_type_to_launch_enabled = true
     [shell.screenshot]
     annotate = true
     confirm_region = true
+    directory = "/home/xiro/Pictures/"
     skip_annotate_on_copy_save = true
 
     [shell.session]
@@ -413,21 +446,28 @@ umbriel_overview_type_to_launch_enabled = true
         action = "shutdown"
         countdown_seconds = 0.0
         enabled = true
-        shortcut = "1"
+        shortcut = "q"
         variant = "destructive"
+
+        [[shell.session.actions]]
+        action = "lock_and_suspend"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "w"
+        variant = "default"
 
         [[shell.session.actions]]
         action = "lock"
         countdown_seconds = 0.0
-        enabled = true
-        shortcut = "2"
+        enabled = false
+        shortcut = "w"
         variant = "default"
 
         [[shell.session.actions]]
         action = "logout"
         countdown_seconds = 0.0
         enabled = true
-        shortcut = "3"
+        shortcut = "e"
         variant = "default"
 
         [[shell.session.actions]]
@@ -435,7 +475,7 @@ umbriel_overview_type_to_launch_enabled = true
         countdown_seconds = 0.0
         enabled = true
         label = "UEFI"
-        shortcut = "4"
+        shortcut = "a"
         variant = "default"
 
         [[shell.session.actions]]
@@ -445,14 +485,14 @@ umbriel_overview_type_to_launch_enabled = true
         enabled = true
         glyph = "reboot"
         label = "Легкая перезагрузка"
-        shortcut = "5"
+        shortcut = "s"
         variant = "default"
 
         [[shell.session.actions]]
         action = "reboot"
         countdown_seconds = 0.0
         enabled = true
-        shortcut = "6"
+        shortcut = "d"
         variant = "default"
 
     [shell.window_switcher]
@@ -484,13 +524,13 @@ directory = "/home/xiro/Pictures/Wallpapers"
 transition = [ "diamond", "disc", "fade", "golden", "honeycomb", "melt", "pixel", "stripes", "vortex", "wipe", "zoom" ]
 
     [wallpaper.default]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-j3wy5p_2560x1440.png"
 
     [wallpaper.last]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-j3wy5p_2560x1440.png"
 
     [wallpaper.monitors.DP-3]
-    path = "/home/xiro/Pictures/Wallpapers/wallhaven-9or2ow_2560x1440.png"
+    path = "/home/xiro/Pictures/Wallpapers/wallhaven-j3wy5p_2560x1440.png"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/xiro/Pictures/Wallpapers/lain.png"
@@ -538,6 +578,9 @@ mirrored = false
 scale = 0.5
 width = 437
 
+[widget.bar_2]
+type = "crian/ampere:bar"
+
 [widget.battery]
 display_mode = "graphic"
 font_weight = 600
@@ -546,7 +589,11 @@ scale = 0.9000000000000001
 [widget.clock]
 anchor = true
 capsule = true
-capsule_radius = 10
+capsule_opacity = 0.5
+capsule_radius = 12
+
+    [widget.clock.actions]
+    right = "exec ~/scripts/layout.sh"
 
 [widget.input_volume]
 show_label = false
@@ -560,6 +607,12 @@ cover_shape = "rounded"
 enable_scroll = false
 hide_when_paused = true
 type = "h465855hgg/lyrics:lyrics"
+
+[widget.mpvpaper]
+type = "noctalia/mpvpaper:mpvpaper"
+
+[widget.mpvpaper_2]
+type = "noctalia/mpvpaper:mpvpaper"
 
 [widget.network]
 show_label = false
@@ -589,11 +642,18 @@ type = "custom_button"
 [widget.privacy]
 hide_inactive = true
 
+[widget.shaders-bar]
+type = "barrulus/umbriel-shaders:shaders-bar"
+
+[widget.shaders_bar_2]
+type = "barrulus/umbriel-shaders:shaders-bar"
+
 [widget.spacer_2]
+length = 6
 type = "spacer"
 
 [widget.spacer_3]
-length = 4
+length = 12
 type = "spacer"
 
 [widget.sysmon]
@@ -607,20 +667,30 @@ font_weight = 800
 group_by_workspace = true
 hide_empty_workspaces = true
 inactive_opacity = 0.5
-scale = 1.1
+scale = 1.1500000000000001
 show_active_indicator = false
 show_workspace_label = false
-workspace_group_active_border_color = "primary_container"
 
 [widget.tray]
+capsule = false
 capsule_fill = "surface_container"
 detached_panel = true
+glyph_position = "after"
 
 [widget.volume]
 show_label = false
 
 [widget.wallhaven]
 type = "noctalia/wallhaven:wallhaven"
+
+[widget.widget]
+type = "faminec/cmf-buds:widget"
+
+[widget.widget_2]
+type = "faminec/cmf-buds:widget"
+
+[widget.widget_3]
+type = "vn1k/cursor:widget"
 
 [widget.workspaces]
 active_pill_size = 1.6
